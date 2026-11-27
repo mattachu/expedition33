@@ -2,7 +2,7 @@
 
 *Generated from `data/pictos-lumina.json`.*
 
-See [`reference/pictos-lumina-catalogue.md`](../reference/pictos-lumina-catalogue.md) for the full list of all 194 Pictos.
+See [`reference/pictos-lumina-catalogue.md`](../reference/pictos-lumina-catalogue.md) for the full list of all Pictos.
 
 ---
 

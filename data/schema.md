@@ -121,7 +121,7 @@ future                       bool         (optional, omit if false) Weapon not y
 
 ## pictos-lumina.json
 
-Single flat array of all 194 Pictos. Each Pictos is unique — only one character can equip it at a time. Learning a Pictos (4 battles) unlocks its effect as a Lumina for all characters at 0 LP cost when that Pictos is equipped; otherwise costs `lp_cost` LP.
+Single flat array of all Pictos. Each Pictos is unique — only one character can equip it at a time. Learning a Pictos (4 battles) unlocks its effect as a Lumina for all characters at 0 LP cost when that Pictos is equipped; otherwise costs `lp_cost` LP.
 
 ```
 pictos[]
