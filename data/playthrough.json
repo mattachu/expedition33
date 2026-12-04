@@ -155,7 +155,7 @@
         {
           "id": "lampmaster",
           "label": "Chromatic Lampmaster — Endless Tower superboss (Thank You Update) — 6 health bars, gimmick-heavy",
-          "done": false
+          "done": true
         }
       ]
     },
@@ -182,7 +182,7 @@
     {
       "id": "endless_tower_dlc",
       "label": "Endless Tower DLC superbosses (4 including Clea Unleashed, Simon the Divergent Star — accessed via Tower canvases after beating originals; added by Thank You Update)",
-      "done": false
+      "done": true
     }
   ]
 }

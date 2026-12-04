@@ -4,7 +4,7 @@
 
 See [`overview/pictos-lumina-summary.md`](../overview/pictos-lumina-summary.md) for Pictos and Lumina currently in use.
 
-**208 Pictos total.** 207 obtained.
+**210 Pictos total.** 209 obtained.
 
 ---
 
@@ -96,7 +96,7 @@ See [`overview/pictos-lumina-summary.md`](../overview/pictos-lumina-summary.md) 
 
 ---
 
-## Damage Modifiers (37 Pictos, 37 obtained)
+## Damage Modifiers (39 Pictos, 39 obtained)
 
 |  | Name | Effect | LP | Stat boosts | Equipped By | Also in |
 |--|------|--------|----|-------------|-------------|---------|
@@ -108,6 +108,7 @@ See [`overview/pictos-lumina-summary.md`](../overview/pictos-lumina-summary.md) 
 | ✓ | Augmented Counter II | 50% increased Counterattack damage. | 5 |  |  |  |
 | ✓ | Augmented Counter III | 75% increased Counterattack damage. | 7 | Health: 1548, Crit: 10% |  |  |
 | ✓ | Augmented First Strike | 50% increased damage on the first hit. Once per battle. | 5 | Speed: 1008, Crit: 18% | Monoco |  |
+| ✓ | Clea's Death | On death, allies gain 25% increased damage until they die. | 15 | Speed: 726, Crit: 37% |  | death |
 | ✓ | Confident Fighter | 30% increased damage, but cannot be healed. | 15 | Health: 222, Crit: 20% |  |  |
 | ✓ | Consuming Attack | Base attack consumes up to 100 Burns to deal 10% more damage per Burn consumed. | 10 | Speed: 836, Crit: 16% |  | burn |
 | ✓ | Double Third | Every third hit of a Skill deals double damage. | 10 | Health: 2757, Speed: 279, Crit: 16% |  |  |
@@ -119,6 +120,7 @@ See [`overview/pictos-lumina-summary.md`](../overview/pictos-lumina-summary.md) 
 | ✓ | Empowering Tint | Healing Tints also apply Powerful. | 5 | Health: 2705, Speed: 546 |  | support |
 | ✓ | Exhausting Power | 50% increased damage when Exhausted. | 2 |  |  |  |
 | ✓ | Feint | Start each turn with 4 Barbapapa stacks. Every 5th hit with a Skill deals 600% more damage. | 15 | Crit: 66% |  |  |
+| ✓ | First Life | 25% increased damage until death. 20% decreased damage on death. (Once) | 15 | Defence: 4722 |  |  |
 | ✓ | First Offensive | First hit dealt and taken deals 50% more damage. | 5 |  |  |  |
 | ✓ | Frenzy | Each successive Skill hit deals 10% more damage. | 20 | Defence: 1572, Speed: 557 |  |  |
 | ✓ | Full Strength | 25% increased damage on full Health. | 15 |  |  |  |

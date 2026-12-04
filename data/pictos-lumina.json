@@ -1,5 +1,5 @@
 {
-  "_notes": "Definitive Pictos/Lumina reference. 194 entries from Fandom wiki merged with player data. JSON is source of truth — generate Markdown via scripts.",
+  "_notes": "Definitive Pictos/Lumina reference. Base-game entries from Fandom wiki plus Verso's Drafts (Thank You Update) additions, merged with player data. JSON is source of truth — generate Markdown via scripts.",
   "pictos": [
     {
       "name": "Accelerating Heal",
@@ -269,7 +269,7 @@
       "lp_cost": 10,
       "obtained": false,
       "equipped_by": null,
-      "notes": "Floating Cemetery — grant Chalier his wish for death"
+      "notes": "Floating Cemetery — grant Chalier his wish for death. Missed on first playthrough (Chalier spared); obtain on NG+."
     },
     {
       "name": "Auto Regen",
@@ -2747,6 +2747,38 @@
       "stats": {
         "speed": 1114
       }
+    },
+    {
+      "name": "First Life",
+      "category": [
+        "damage"
+      ],
+      "effect": "25% increased damage until death. 20% decreased damage on death. (Once)",
+      "lp_cost": 15,
+      "obtained": true,
+      "equipped_by": null,
+      "level": 33,
+      "stats": {
+        "defence": 4722
+      },
+      "notes": "Endless Tower: Chromatic Lampmaster drop (Thank You Update)"
+    },
+    {
+      "name": "Clea's Death",
+      "category": [
+        "damage",
+        "death"
+      ],
+      "effect": "On death, allies gain 25% increased damage until they die.",
+      "lp_cost": 15,
+      "obtained": true,
+      "equipped_by": null,
+      "level": 33,
+      "stats": {
+        "speed": 726,
+        "crit": "37%"
+      },
+      "notes": "Endless Tower: Clea Unleashed drop (Thank You Update)"
     }
   ],
   "core_lumina_suite": {
@@ -3017,7 +3049,7 @@
     {
       "name": "Feint",
       "lp": 15,
-      "notes": "For multi-hit characters, it can give a big boost, but blocks single-hit attacks and doesn't give much more than Frenzy and Double Thurd together."
+      "notes": "For multi-hit characters, it can give a big boost, but blocks single-hit attacks and doesn't give much more than Frenzy and Double Third together."
     },
     {
       "name": "Powerful On Shell",
