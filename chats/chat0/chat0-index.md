@@ -2,9 +2,19 @@
 
 Chat between Matt and ChatGPT.
 
+---
+
 ## Continuous Transcript
 
 * [Formatted](chat0.md) / [Raw](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chat0/chat0.md)
+
+---
+
+## Fidelity note
+
+The part files are not a verbatim copy of the transcript. Matt's turns are intact apart from minor speech-to-text corrections and collapsed image-upload lines. In most parts (6–33, except 9 and 23) ChatGPT's turns were condensed during formatting — about 25% shorter overall — and one exchange is missing from Part 12 (*Maelle Break damage*: Matt's question about putting Combo Attack I on Maelle, and ChatGPT's answer). `chat0.md` is the complete text and is authoritative; use the part files for quick reading only. Identified in the November 2026 repo review.
+
+---
 
 ## Part Files (Claude-readable)
 
@@ -41,6 +51,8 @@ Chat between Matt and ChatGPT.
 * Part 31 — Glissando Navigation, Drapes Hint, Island Name Corrected: [Raw](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chat0/chat0-part31.md)
 * Part 32 — Glissando Bypass Disproved, Meta-Discussion of Failure Mode: [Raw](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chat0/chat0-part32.md)
 * Part 33 — Glissando and Tisseur Verified, Defaults Hardened, Export Request: [Raw](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chat0/chat0-part33.md)
+
+---
 
 ## Table of Contents
 
@@ -229,4 +241,5 @@ Chat between Matt and ChatGPT.
 - **[Strengthening ChatGPT defaults and exporting chat as Markdown](chat0.md#strengthening-chatgpt-defaults-and-exporting-chat-as-markdown)** — Matt asks to strengthen the Expedition 33 default to require external source checks before answering any question, not just navigation ones — noting that ChatGPT's value is fast research and spoiler-controlled summarisation, not recalled knowledge. ChatGPT confirms this as a hard new preference: research first always, answers framed as "guides say X" rather than "I think X," with spoilers filtered by default. The chat ends with Matt asking for a full Markdown export of the conversation; ChatGPT explains it cannot reliably retrieve the full transcript programmatically and offers two alternatives: Matt pastes the text for formatting, or ChatGPT provides a template.
 
 ---
-*Generated: 2026-03-26*
+*Generated: 2026-03-26*  
+*Updated: 2026-12-03*

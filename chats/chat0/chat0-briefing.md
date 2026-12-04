@@ -103,3 +103,8 @@ The files for each chunk are on Github and can be accessed through jsDelivr:
 31. https://cdn.jsdelivr.net/gh/mattachu/claude-expedition33@bd8d2870/chats/chat0/chat0-part31.md
 32. https://cdn.jsdelivr.net/gh/mattachu/claude-expedition33@bd8d2870/chats/chat0/chat0-part32.md
 33. https://cdn.jsdelivr.net/gh/mattachu/claude-expedition33@bd8d2870/chats/chat0/chat0-part33.md
+<!-- Outcome note added after November 2026 repo review -->
+
+## Outcome (November 2026 review)
+
+Processing is complete: 33 part files, listed in `chat0-index.md`. Despite the "leave prose as-is" rule above, the formatting pass condensed ChatGPT's turns in most parts — see the Fidelity note in `chat0-index.md`. `chat0.md` remains the complete, authoritative text. The jsDelivr URLs in this briefing are historical; the index uses raw.githubusercontent.com links.

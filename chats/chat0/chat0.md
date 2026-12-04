@@ -9804,6 +9804,8 @@ Please tell me one of the following:
 I will not move on until you confirm the extraction, because everything else depends on this being right.
 
 
+## More screenshots provided
+
 **Matt:**
 Uploaded image
 Uploaded image
@@ -15445,6 +15447,8 @@ and a short checklist of what I still don’t know about your save that could ch
 If you want that, say: “Do the deep trawl and build the session bible.”
 
 
+## Session ledger
+
 **Matt:**
 Do an even deeper trawl and build the session ledger.
 
@@ -18567,7 +18571,7 @@ If you want, the next useful step would be:
 identifying one Lumina swap that minimally weakens turn-1 clears but improves AP flow past turn 2 — without touching your core Virtuose identity.
 
 
-## Balancing trash fight domination with long-term AP flow 18570
+## Balancing trash fight domination with long-term AP flow
 
 **Matt:**
 Ok, do that
@@ -21054,7 +21058,7 @@ suggest one small prep tweak that makes the fight much smoother.
 But the navigation question is now settled.
 
 
-## Meta-discussion of ChatGPT's obstinate adherance to unfounded assumptions
+## Meta-discussion of ChatGPT's obstinate adherence to unfounded assumptions
 
 **Matt:**
 That is ridiculous. You kept hinting for ages that there was another route. 
