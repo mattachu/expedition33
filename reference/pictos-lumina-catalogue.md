@@ -2,9 +2,9 @@
 
 *Generated from `data/pictos-lumina.json`.*
 
-See [`overview/pictos-lumina-summary.md`](../overview/pictos-lumina-summary.md) for Pictos and Lumina currently in use.
-
 **210 Pictos total.** 209 obtained.
+
+See [`overview/pictos-lumina-summary.md`](../overview/pictos-lumina-summary.md) for Pictos and Lumina currently in use.
 
 ---
 

@@ -68,6 +68,10 @@ Fetch that file only when reviewing specific past errors.
 - Chroma: 1801759
 <!-- GENERATED:END -->
 
+<!-- GENERATED:START pictos:count -->
+**210 Pictos total.** 209 obtained.
+<!-- GENERATED:END -->
+
 ---
 
 ## Section 3: Playstyle Notes

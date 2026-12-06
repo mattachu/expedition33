@@ -2,6 +2,10 @@
 
 *Generated from `data/pictos-lumina.json`.*
 
+<!-- GENERATED:START pictos:count -->
+**210 Pictos total.** 209 obtained.
+<!-- GENERATED:END -->
+
 See [`reference/pictos-lumina-catalogue.md`](../reference/pictos-lumina-catalogue.md) for the full list of all Pictos.
 
 ---
