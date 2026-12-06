@@ -2045,6 +2045,13 @@ def gen_lumina_future(pictos_lumina, plu):
     return md_table(['Lumina', 'LP', 'Effect', 'Notes'], rows)
 
 
+def gen_pictos_count(pictos_lumina):
+    """Pictos total/obtained line, shared by the catalogue and pictos-lumina-summary.md."""
+    pictos = pictos_lumina['pictos']
+    obtained = sum(1 for p in pictos if p.get('obtained'))
+    return f'**{len(pictos)} Pictos total.** {obtained} obtained.'
+
+
 def gen_phase_checklist(playthrough):
     checklist = playthrough.get('current_phase_checklist', [])
 
@@ -2133,6 +2140,7 @@ def build_generators(data):
                                                                           reserve_party)
     gens['lumina:situational']                   = gen_lumina_situational(pictos_lumina, plu)
     gens['lumina:future']                        = gen_lumina_future(pictos_lumina, plu)
+    gens['pictos:count']                         = gen_pictos_count(pictos_lumina)
     gens['playthrough:current_phase_checklist']  = gen_phase_checklist(playthrough)
     gens['playthrough:phase_3_checklist']        = gen_phase_checklist(playthrough)  # compat
 
@@ -2357,17 +2365,15 @@ def generate_pictos_catalogue(pictos_lumina, out_path, dry_run=False):
     for p in pictos:
         by_cat.setdefault(primary_cat(p), []).append(p)
 
-    obtained_total = sum(1 for p in pictos if p.get('obtained'))
-
     lines = [
         '# Clair Obscur: Expedition 33 — Pictos Catalogue',
         '',
         '*Generated from `data/pictos-lumina.json`.*',
         '',
+        gen_pictos_count(pictos_lumina),
+        '',
         ('See [`overview/pictos-lumina-summary.md`](../overview/pictos-lumina-summary.md) '
          'for Pictos and Lumina currently in use.'),
-        '',
-        f'**{len(pictos)} Pictos total.** {obtained_total} obtained.',
         '',
         '---',
         '',
