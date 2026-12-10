@@ -40,7 +40,7 @@
       },
       {
         "name": "Burn Affinity",
-        "notes": "DPS expansion. 25% increased damage against burning targets. Synergy: Burning Shots and Marking Shots (Free Aim) can seed burn."
+        "notes": "DPS expansion. 25% increased damage against burning targets. Synergy: Burning Shots (Free Aim) can seed burn."
       },
       {
         "name": "Charging Critical",
@@ -64,7 +64,7 @@
       },
       {
         "name": "First Offensive",
-        "notes": "DPS expansion. 50% increased damage on first hit dealt, once per battle."
+        "notes": "DPS expansion. 50% increased damage on first hit dealt and taken, once per battle."
       },
       {
         "name": "Frenzy",
@@ -84,7 +84,7 @@
       },
       {
         "name": "Warming Up",
-        "notes": "DPS expansion. Damage increases with each attack, up to 20% at 5 stacks. Strong with sustained multi-turn presence."
+        "notes": "DPS expansion. 5% increased damage per turn, up to 25% at 5 stacks. Strong with sustained multi-turn presence."
       },
       {
         "name": "At Death's Door",
@@ -266,7 +266,7 @@
       },
       {
         "name": "First Offensive",
-        "notes": "DPS expansion. 50% increased damage on first hit dealt, once per battle."
+        "notes": "DPS expansion. 50% increased damage on first hit dealt and taken, once per battle."
       },
       {
         "name": "Frenzy",
@@ -286,7 +286,7 @@
       },
       {
         "name": "Warming Up",
-        "notes": "DPS expansion. Damage increases with each attack, up to 20% at 5 stacks."
+        "notes": "DPS expansion. 5% increased damage per turn, up to 25% at 5 stacks."
       },
       {
         "name": "At Death's Door",
@@ -436,7 +436,7 @@
       },
       {
         "name": "Accelerating Heal",
-        "notes": "Personal addition. Healing an ally also applies Rush for 1 turn."
+        "notes": "Personal addition. Healing an ally also applies Rush for 1 turn. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it."
       },
       {
         "name": "Charging Alteration",
@@ -444,11 +444,11 @@
       },
       {
         "name": "Energising Heal",
-        "notes": "Personal addition. +2 AP on healing an ally."
+        "notes": "Personal addition. +2 AP on healing an ally. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it."
       },
       {
         "name": "Gradient Break",
-        "notes": "Personal addition. +50% Gradient Charge on Breaking a target - charges Fortune's Fury gauge."
+        "notes": "Personal addition. +50% Gradient Charge on Breaking a target - charges Gradient skills."
       },
       {
         "name": "Healing Tint Energy",
@@ -456,7 +456,7 @@
       },
       {
         "name": "Protecting Heal",
-        "notes": "Personal addition. Shell on healing an ally."
+        "notes": "Personal addition. Shell on healing an ally. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it."
       },
       {
         "name": "Powerful Revive",
@@ -541,7 +541,7 @@
       "crit": "100%",
       "_note": "Stats with Kralim (33) and Clea's Life (L30), Sweet Kill (L31), Rush On Powerful (L31) Pictos equipped."
     },
-    "weapon_equipped": "Kralim",
+    "weapon_equipped": "Cleim",
     "pictos_equipped": [
       "Clea's Life",
       "Sweet Kill",
@@ -581,7 +581,7 @@
       },
       {
         "name": "First Offensive",
-        "notes": "DPS expansion. 50% increased damage on first hit dealt, once per battle."
+        "notes": "DPS expansion. 50% increased damage on first hit dealt and taken, once per battle."
       },
       {
         "name": "Frenzy",
@@ -601,7 +601,7 @@
       },
       {
         "name": "Warming Up",
-        "notes": "DPS expansion. Damage increases with each attack, up to 20% at 5 stacks."
+        "notes": "DPS expansion. 5% increased damage per turn, up to 25% at 5 stacks."
       },
       {
         "name": "Clea's Life",
@@ -613,7 +613,7 @@
       },
       {
         "name": "Accelerating Heal",
-        "notes": "Personal addition. Healing an ally also applies Rush for 1 turn."
+        "notes": "Personal addition. Healing an ally also applies Rush for 1 turn. Typhoon's heal-over-time is thought to trigger it (unconfirmed)."
       },
       {
         "name": "Breaking Attack",
@@ -625,7 +625,7 @@
       },
       {
         "name": "Protecting Heal",
-        "notes": "Personal addition. Shell on healing an ally."
+        "notes": "Personal addition. Shell on healing an ally. Typhoon's heal-over-time is thought to trigger it (unconfirmed)."
       },
       {
         "name": "Sweet Kill",
@@ -637,12 +637,12 @@
       }
     ],
     "skills_equipped": [
-      "Hell",
-      "Terraquake",
+      "Elemental Trick",
+      "Elemental Genesis",
       "Lightning Dance",
-      "Healing Light",
-      "Thermal Transfer",
-      "Elemental Genesis"
+      "Hell",
+      "Typhoon",
+      "Terraquake"
     ],
     "skills_learned": [
       "Crustal Crush",
@@ -757,6 +757,18 @@
       {
         "name": "Staggering Attack",
         "notes": "Personal addition. 50% increased Break damage on Base Attack."
+      },
+      {
+        "name": "Augmented First Strike",
+        "notes": "Free from Pictos."
+      },
+      {
+        "name": "Charging Critical",
+        "notes": "Free from Pictos."
+      },
+      {
+        "name": "Pro Retreat",
+        "notes": "Free from Pictos."
       }
     ],
     "skills_equipped": [

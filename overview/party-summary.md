@@ -9,7 +9,7 @@
 | [Maelle](../characters/maelle.md) | 99    | Primary DPS                  | Lithum (33)   | Energising Turn, Empowering Break, Shortcut            | 521/521 |
 | [Verso](../characters/verso.md)   | 99    | Endgame main DPS             | Simoso (33)   | Alternating Critical, Quick Break, Energising Stun     | 469/469 |
 | [Sciel](../characters/sciel.md)   | 99    | Pure support                 | Litheson (33) | Energy Master, Breaking Death, Powerful Revive         | 326/326 |
-| [Lune](../characters/lune.md)     | 99    | DPS / healer (reserve)       | Kralim (33)   | Clea's Life, Sweet Kill, Rush On Powerful              | 461/461 |
+| [Lune](../characters/lune.md)     | 99    | DPS / healer (reserve)       | Cleim (33)    | Clea's Life, Sweet Kill, Rush On Powerful              | 461/461 |
 | [Monoco](../characters/monoco.md) | 99    | Break + AP support (reserve) | Joyaro (33)   | Augmented First Strike, Charging Critical, Pro Retreat | 348/348 |
 
 ---
@@ -76,18 +76,18 @@
 | Lumina                 | Change | LP | Notes                                                                                                                                                                                                                       |
 |------------------------|--------|----|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Augmented First Strike | Added  | 5  | DPS expansion. 50% increased damage on first hit, once per battle.                                                                                                                                                          |
-| Burn Affinity          | Added  | 10 | DPS expansion. 25% increased damage against burning targets. Synergy: Burning Shots and Marking Shots (Free Aim) can seed burn.                                                                                             |
+| Burn Affinity          | Added  | 10 | DPS expansion. 25% increased damage against burning targets. Synergy: Burning Shots (Free Aim) can seed burn.                                                                                                               |
 | Charging Critical      | Added  | 10 | DPS expansion. +20% Gradient Charge on Critical Hit, once per turn. Fires every turn at 109% crit.                                                                                                                          |
 | Dead Energy I          | Added  | 2  | DPS expansion. +3 AP on killing an enemy.                                                                                                                                                                                   |
 | Dead Energy II         | Added  | 2  | DPS expansion. +3 AP on killing an enemy (stacks with Dead Energy I).                                                                                                                                                       |
 | Double Third           | Added  | 10 | DPS expansion. Every 3rd hit deals double damage. Fires on multi-hit skills (Sword Ballet, Burning Canvas).                                                                                                                 |
 | Empowering Dodge       | Added  | 5  | DPS expansion. 5% increased damage per consecutive dodge, stacks to 10. Parry does not reset the stack.                                                                                                                     |
-| First Offensive        | Added  | 5  | DPS expansion. 50% increased damage on first hit dealt, once per battle.                                                                                                                                                    |
+| First Offensive        | Added  | 5  | DPS expansion. 50% increased damage on first hit dealt and taken, once per battle.                                                                                                                                          |
 | Frenzy                 | Added  | 20 | DPS expansion. Each successive Skill hit deals 10% more damage. Fires on multi-hit skills (Sword Ballet, Burning Canvas) - not on single-hit Stendhal/Gommage.                                                              |
 | Glass Cannon           | Added  | 10 | DPS expansion. 25% increased damage, 25% increased damage taken.                                                                                                                                                            |
 | Immaculate             | Added  | 10 | DPS expansion. 30% increased damage until first hit received.                                                                                                                                                               |
 | Powerful Shield        | Added  | 5  | DPS expansion. 10% increased damage per Shield Point on self.                                                                                                                                                               |
-| Warming Up             | Added  | 15 | DPS expansion. Damage increases with each attack, up to 20% at 5 stacks. Strong with sustained multi-turn presence.                                                                                                         |
+| Warming Up             | Added  | 15 | DPS expansion. 5% increased damage per turn, up to 25% at 5 stacks. Strong with sustained multi-turn presence.                                                                                                              |
 | At Death's Door        | Added  | 5  | Low-health expansion. 50% increased damage below 10% HP. Active permanently while at 1 HP from Last Chance.                                                                                                                 |
 | Confident Fighter      | Added  | 15 | Low-health expansion. 30% increased damage, cannot be healed. Conflicts with Sciel's healing - accepted tradeoff for the Low-health build.                                                                                  |
 | In Medias Res          | Added  | 10 | Low-health expansion. +3 Shields at battle start, max Health halved. HP penalty irrelevant at 1 HP from Last Chance.                                                                                                        |
@@ -139,12 +139,12 @@
 | Dead Energy II         | Added  | 2  | DPS expansion. +3 AP on killing an enemy (stacks with Dead Energy I).                                                                                                                                                    |
 | Double Third           | Added  | 10 | DPS expansion. Every 3rd hit deals double damage. Fires on hits 3/6/9/12 of 13-hit Steeled Strike.                                                                                                                       |
 | Empowering Dodge       | Added  | 5  | DPS expansion. 5% increased damage per consecutive dodge, stacks to 10. Parry does not reset the stack.                                                                                                                  |
-| First Offensive        | Added  | 5  | DPS expansion. 50% increased damage on first hit dealt, once per battle.                                                                                                                                                 |
+| First Offensive        | Added  | 5  | DPS expansion. 50% increased damage on first hit dealt and taken, once per battle.                                                                                                                                       |
 | Frenzy                 | Added  | 20 | DPS expansion. Each successive Skill hit deals 10% more damage. Major multiplier on 13-hit Steeled Strike.                                                                                                               |
 | Glass Cannon           | Added  | 10 | DPS expansion. 25% increased damage, 25% increased damage taken.                                                                                                                                                         |
 | Immaculate             | Added  | 10 | DPS expansion. 30% increased damage until first hit received.                                                                                                                                                            |
 | Powerful Shield        | Added  | 5  | DPS expansion. 10% increased damage per Shield Point on self.                                                                                                                                                            |
-| Warming Up             | Added  | 15 | DPS expansion. Damage increases with each attack, up to 20% at 5 stacks.                                                                                                                                                 |
+| Warming Up             | Added  | 15 | DPS expansion. 5% increased damage per turn, up to 25% at 5 stacks.                                                                                                                                                      |
 | At Death's Door        | Added  | 5  | Low-health expansion. 50% increased damage below 10% HP. Active permanently while at 1 HP from Overload.                                                                                                                 |
 | Confident Fighter      | Added  | 15 | Low-health expansion. 30% increased damage, cannot be healed.                                                                                                                                                            |
 | In Medias Res          | Added  | 10 | Low-health expansion. +3 Shields at battle start, max Health halved. HP penalty irrelevant at 1 HP from Overload.                                                                                                        |
@@ -188,12 +188,12 @@
 | Breaking Counter    | Added  | 3  | Support expansion. 50% increased Break damage on Counterattack.                                                                                                                                  |
 | Exposing Break      | Added  | 5  | Support expansion. Apply Defenceless on Breaking a target - sets up the next hit against that enemy with a damage boost compounding the Break bonus itself.                                      |
 | Recovery            | Added  | 10 | Support expansion. Recovers 10% Health on turn start. Passive self-heal - practical substitute for Clea's Life given Sciel spends turns on Fortune's Fury/Intervention rather than self-healing. |
-| Accelerating Heal   | Added  | 5  | Personal addition. Healing an ally also applies Rush for 1 turn.                                                                                                                                 |
+| Accelerating Heal   | Added  | 5  | Personal addition. Healing an ally also applies Rush for 1 turn. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it.                                                |
 | Charging Alteration | Added  | 10 | Personal addition. +10% Gradient Charge on applying a Buff, once per turn - fires regularly given Sciel's buff-heavy turns.                                                                      |
-| Energising Heal     | Added  | 10 | Personal addition. +2 AP on healing an ally.                                                                                                                                                     |
-| Gradient Break      | Added  | 5  | Personal addition. +50% Gradient Charge on Breaking a target - charges Fortune's Fury gauge.                                                                                                     |
+| Energising Heal     | Added  | 10 | Personal addition. +2 AP on healing an ally. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it.                                                                    |
+| Gradient Break      | Added  | 5  | Personal addition. +50% Gradient Charge on Breaking a target - charges Gradient skills.                                                                                                          |
 | Healing Tint Energy | Added  | 1  | Personal addition. Healing Tints also give 1 AP.                                                                                                                                                 |
-| Protecting Heal     | Added  | 5  | Personal addition. Shell on healing an ally.                                                                                                                                                     |
+| Protecting Heal     | Added  | 5  | Personal addition. Shell on healing an ally. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it.                                                                    |
 | Powerful Revive     | Added  | —  | Free from Pictos. Apply Powerful for 3 turns when revived - synergy with repeated revives in long boss fights.                                                                                   |
 
 **LP:** 326/326
@@ -239,7 +239,7 @@
 
 ### Lune
 
-**Level:** 99 | **Role:** DPS / healer (reserve) | **Weapon:** Kralim (33)
+**Level:** 99 | **Role:** DPS / healer (reserve) | **Weapon:** Cleim (33)
 
 | Stat    | Base | Modified |
 |---------|------|----------|
@@ -268,18 +268,18 @@
 | Dead Energy II         | Added  | 2  | DPS expansion. +3 AP on killing an enemy (stacks with Dead Energy I).                                                                                            |
 | Double Third           | Added  | 10 | DPS expansion. Every 3rd hit deals double damage. Fires on hits 3/6/9/12 of 12-hit Lightning Dance.                                                              |
 | Empowering Dodge       | Added  | 5  | DPS expansion. 5% increased damage per consecutive dodge, stacks to 10. Parry does not reset the stack.                                                          |
-| First Offensive        | Added  | 5  | DPS expansion. 50% increased damage on first hit dealt, once per battle.                                                                                         |
+| First Offensive        | Added  | 5  | DPS expansion. 50% increased damage on first hit dealt and taken, once per battle.                                                                               |
 | Frenzy                 | Added  | 20 | DPS expansion. Each successive Skill hit deals 10% more damage. Major multiplier on 12-hit Lightning Dance with 3-stain consumption (x5 base damage multiplier). |
 | Glass Cannon           | Added  | 10 | DPS expansion. 25% increased damage, 25% increased damage taken. Risk mitigated by Clea's Life maintaining full HP each clean turn.                              |
 | Immaculate             | Added  | 10 | DPS expansion. 30% increased damage until first hit received.                                                                                                    |
 | Powerful Shield        | Added  | 5  | DPS expansion. 10% increased damage per Shield Point on self.                                                                                                    |
-| Warming Up             | Added  | 15 | DPS expansion. Damage increases with each attack, up to 20% at 5 stacks.                                                                                         |
+| Warming Up             | Added  | 15 | DPS expansion. 5% increased damage per turn, up to 25% at 5 stacks.                                                                                              |
 | Clea's Life            | Added  | —  | Full-health expansion. Free from Pictos. Restore to full Health on turn start if no damage taken.                                                                |
 | Full Strength          | Added  | 15 | Full-health expansion. 25% increased damage at full Health. Maintained by Clea's Life restoring full HP each clean turn.                                         |
-| Accelerating Heal      | Added  | 5  | Personal addition. Healing an ally also applies Rush for 1 turn.                                                                                                 |
+| Accelerating Heal      | Added  | 5  | Personal addition. Healing an ally also applies Rush for 1 turn. Typhoon's heal-over-time is thought to trigger it (unconfirmed).                                |
 | Breaking Attack        | Added  | 10 | Personal addition. Apply Break damage on base attack if Break bar full.                                                                                          |
 | Energising Burn        | Added  | 10 | Personal addition. +1 AP on applying Burn, once per turn - fires on Hell setup turn.                                                                             |
-| Protecting Heal        | Added  | 5  | Personal addition. Shell on healing an ally.                                                                                                                     |
+| Protecting Heal        | Added  | 5  | Personal addition. Shell on healing an ally. Typhoon's heal-over-time is thought to trigger it (unconfirmed).                                                    |
 | Sweet Kill             | Added  | —  | Free from Pictos. Recover 50% Health on killing an enemy - synergy with Lightning Dance securing kills, supports Full Strength uptime.                           |
 | Rush On Powerful       | Added  | —  | Free from Pictos. Apply Rush on applying Powerful.                                                                                                               |
 
@@ -309,17 +309,20 @@
 
 **Lumina adjustments:**
 
-| Lumina            | Change | LP | Notes                                                                                                                                                       |
-|-------------------|--------|----|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Breaking Attack   | Added  | 10 | Support expansion. Apply Break damage on base attack if Break bar is full.                                                                                  |
-| Breaking Counter  | Added  | 3  | Support expansion. 50% increased Break damage on Counterattack.                                                                                             |
-| Exposing Break    | Added  | 5  | Support expansion. Apply Defenceless on Breaking a target - sets up the next hit against that enemy with a damage boost compounding the Break bonus itself. |
-| Recovery          | Added  | 10 | Support expansion. Recovers 10% Health on turn start.                                                                                                       |
-| Break Specialist  | Added  | 1  | Personal addition. 50% increased Break damage, 20% reduced hit damage - net positive given Monoco's role is Break-focused utility, not direct damage.       |
-| Energising Break  | Added  | 3  | Personal addition. +3 AP on Breaking a target.                                                                                                              |
-| Empowering Break  | Added  | 3  | Personal addition. Gain Powerful on Breaking a target.                                                                                                      |
-| Gradient Break    | Added  | 5  | Personal addition. +50% Gradient Charge on Breaking a target.                                                                                               |
-| Staggering Attack | Added  | 1  | Personal addition. 50% increased Break damage on Base Attack.                                                                                               |
+| Lumina                 | Change | LP | Notes                                                                                                                                                       |
+|------------------------|--------|----|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Breaking Attack        | Added  | 10 | Support expansion. Apply Break damage on base attack if Break bar is full.                                                                                  |
+| Breaking Counter       | Added  | 3  | Support expansion. 50% increased Break damage on Counterattack.                                                                                             |
+| Exposing Break         | Added  | 5  | Support expansion. Apply Defenceless on Breaking a target - sets up the next hit against that enemy with a damage boost compounding the Break bonus itself. |
+| Recovery               | Added  | 10 | Support expansion. Recovers 10% Health on turn start.                                                                                                       |
+| Break Specialist       | Added  | 1  | Personal addition. 50% increased Break damage, 20% reduced hit damage - net positive given Monoco's role is Break-focused utility, not direct damage.       |
+| Energising Break       | Added  | 3  | Personal addition. +3 AP on Breaking a target.                                                                                                              |
+| Empowering Break       | Added  | 3  | Personal addition. Gain Powerful on Breaking a target.                                                                                                      |
+| Gradient Break         | Added  | 5  | Personal addition. +50% Gradient Charge on Breaking a target.                                                                                               |
+| Staggering Attack      | Added  | 1  | Personal addition. 50% increased Break damage on Base Attack.                                                                                               |
+| Augmented First Strike | Added  | —  | Free from Pictos.                                                                                                                                           |
+| Charging Critical      | Added  | —  | Free from Pictos.                                                                                                                                           |
+| Pro Retreat            | Added  | —  | Free from Pictos.                                                                                                                                           |
 
 **LP:** 348/348
 

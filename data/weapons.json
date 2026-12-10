@@ -1,5 +1,5 @@
 {
-  "_notes": "Weapon inventory for all characters. Static fields: name, element, scaling, effects. Mutable fields: level, power, obtained. Flags (omit if false): obtained, future, rejected. Equipped weapon is in data/characters.json weapon_equipped field.",
+  "_notes": "Weapon inventory for all characters. Static fields: name, element, scaling, effects. Mutable fields: level, power, obtained. Flags (omit if false): obtained, alt (a valid alternative), rejected. Previous weapons have no flag: the character file places their generated block under Previous. Equipped weapon is in data/characters.json weapon_equipped field.",
   "Maelle": [
     {
       "name": "Lithum",
@@ -45,7 +45,8 @@
           "description": "Defensive stance receives Heal instead of Burn damage."
         }
       ],
-      "notes": "Core weapon for burn-stacking build."
+      "notes": "Core weapon for burn-stacking build. Defence A / Luck B: needs a respec from Lithum's Luck/Agility.",
+      "alt": true
     },
     {
       "name": "Glaisum",
@@ -68,16 +69,30 @@
           "description": "Cleanse self status effects on switching to Virtuose."
         }
       ],
-      "notes": "Same scaling as Medalum/Lithum — no respec needed. More defensive/supportive than Lithum."
+      "notes": "Defence A / Agility B: needs Defence, so a respec from Lithum's Luck/Agility. A more defensive, supportive way to play Maelle.",
+      "alt": true
     },
     {
       "name": "Melarum",
-      "level": 10,
+      "level": 17,
       "power": null,
-      "element": null,
-      "scaling": null,
+      "element": "Physical",
+      "scaling": "Vitality B, Luck C",
       "obtained": true,
-      "effects": [],
+      "effects": [
+        {
+          "level": 4,
+          "description": "Allies recover 20% Health on switching to Virtuose Stance."
+        },
+        {
+          "level": 10,
+          "description": "Applies Shell when Health is above 80%."
+        },
+        {
+          "level": 20,
+          "description": "Switch to Virtuose Stance when Health falls below 50%."
+        }
+      ],
       "notes": "Source unknown — do not assert Old Lumiere post-Renoir."
     },
     {
@@ -297,7 +312,9 @@
           "level": 20,
           "description": "Second hit of a Skill and following hits don't consume Mark."
         }
-      ]
+      ],
+      "alt": true,
+      "notes": "Multi-hit alternative (L4 bonus stacks with Frenzy). Same attributes as Lithum (Luck/Agility), so no respec."
     },
     {
       "name": "Coldum",
@@ -320,6 +337,29 @@
           "description": "If Stanceless, Base Attack switches to Defensive Stance."
         }
       ]
+    },
+    {
+      "name": "Medalum",
+      "level": 33,
+      "power": null,
+      "element": "Physical",
+      "scaling": "Defence S, Agility A",
+      "obtained": true,
+      "effects": [
+        {
+          "level": 4,
+          "description": "Start in Virtuose Stance."
+        },
+        {
+          "level": 10,
+          "description": "In Virtuose Stance, every Burn applied is doubled."
+        },
+        {
+          "level": 20,
+          "description": "In Virtuose Stance, Burn deals double damage."
+        }
+      ],
+      "notes": "Early and mid-game weapon. Replaced by Lithum (respec from Defence+Agility to Luck+Agility)."
     }
   ],
   "Verso": [
@@ -367,7 +407,8 @@
           "description": "Burn damage +50% per Rank up to 300% at S."
         }
       ],
-      "notes": "Burn-stacking build. Synergises with Maelle's Burning Canvas."
+      "notes": "Burn-stacking build. Synergises with Maelle's Burning Canvas.",
+      "alt": true
     },
     {
       "name": "Contorso",
@@ -390,16 +431,16 @@
           "description": "Lightning strike on Crits."
         }
       ],
-      "notes": "S-tier Act 3 weapon. Deferred — same rank-loss-on-hit vulnerability as Chevalam, no forgiveness."
+      "notes": "Rejected: loses Rank S when hit, with no forgiveness. Simoso already keeps Verso at Rank A or above.",
+      "rejected": true
     },
     {
       "name": "Gaulteram",
       "level": 12,
       "power": null,
-      "element": null,
+      "element": "Earth",
       "scaling": "Agility A, Luck B",
       "obtained": true,
-      "rejected": true,
       "effects": [
         {
           "level": 4,
@@ -462,7 +503,6 @@
       "element": "Light",
       "scaling": "Vitality A, Agility S",
       "obtained": true,
-      "future": true,
       "effects": [
         {
           "level": 4,
@@ -486,9 +526,9 @@
       "element": null,
       "scaling": "Agility A, Luck B",
       "obtained": true,
-      "future": true,
       "effects": [],
-      "notes": "Rank gain on Counterattack. Deferred until parry/counterattack rate improves."
+      "notes": "Rejected: Rank gain on Counterattack depends on parrying, which isn't reliable enough to build around.",
+      "rejected": true
     },
     {
       "name": "Sakaram",
@@ -523,12 +563,25 @@
     },
     {
       "name": "Lanceram",
-      "level": 15,
+      "level": 33,
       "power": null,
-      "element": null,
-      "scaling": null,
+      "element": "Physical",
+      "scaling": "Vitality S, Agility A",
       "obtained": true,
-      "effects": []
+      "effects": [
+        {
+          "level": 4,
+          "description": "Rank can't be lower than C."
+        },
+        {
+          "level": 10,
+          "description": "Base Attack gives 4 Perfection."
+        },
+        {
+          "level": 20,
+          "description": "Parrying gives 2 Perfection instead of 1."
+        }
+      ]
     },
     {
       "name": "Liteso",
@@ -640,7 +693,6 @@
       "element": "Light",
       "scaling": "Vitality B, Agility A",
       "obtained": true,
-      "future": true,
       "effects": [
         {
           "level": 4,
@@ -655,7 +707,8 @@
           "description": "20% increased Light damage with Skills."
         }
       ],
-      "notes": "Can't reach Rank S. Required for End Bringer stunlock build (Plan F). Purchased from merchant in Renoir's Drafts area. Scaling becomes Vitality A, Agility S at L33."
+      "notes": "Can't reach Rank S. Used for Plan F (End Bringer stunlock), which beat Simon in Chat 24. Sold by the Cruler merchant in Coastal Cave (per guide sites). Scaling becomes Vitality A, Agility S at L33.",
+      "alt": true
     },
     {
       "name": "Esquiso",
@@ -677,7 +730,9 @@
           "level": 20,
           "description": "Gradient attacks deal 100% more damage."
         }
-      ]
+      ],
+      "rejected": true,
+      "notes": "Rejected: rewards dying repeatedly to stack damage. Not Matt's playstyle."
     },
     {
       "name": "Cultam",
@@ -731,9 +786,8 @@
       "level": 31,
       "power": 4151,
       "element": "Earth",
-      "scaling": "Defence B (+517), Luck A (+1358)",
+      "scaling": "Defence B, Luck A",
       "obtained": true,
-      "future": true,
       "effects": [
         {
           "level": 4,
@@ -748,7 +802,8 @@
           "description": "20% increased damage per consecutive turn without taking damage, stacks up to 5 times."
         }
       ],
-      "notes": "Purchased from Renoir's Drafts merchant (89,884 Chroma). Alternative endgame weapon; character-locked to Sciel. Not suitable for current support role. Revisit only if a dedicated Sciel DPS build is ever explored."
+      "notes": "Purchased from Renoir's Drafts merchant (89,884 Chroma). Character-locked to Sciel. Best weapon for a DPS Sciel; her current role is support.",
+      "alt": true
     },
     {
       "name": "Chation",
@@ -771,7 +826,8 @@
           "description": "+100% Burn damage in Twilight."
         }
       ],
-      "notes": "Double damage risk. Deferred."
+      "notes": "Best weapon for a Burn-focused Sciel; her current role is support. L4 makes Sciel take double damage.",
+      "alt": true
     },
     {
       "name": "Ramasson",
@@ -1068,7 +1124,7 @@
           "description": "+1 AP when Stains are consumed."
         }
       ],
-      "notes": "Element unconfirmed — verify in game. Required for Elemental Genesis build."
+      "notes": "Required for Elemental Genesis build."
     },
     {
       "name": "Trebuchim",
@@ -1077,7 +1133,6 @@
       "element": "Lightning",
       "scaling": "Vitality A, Luck B",
       "obtained": true,
-      "rejected": true,
       "effects": [
         {
           "level": 4,
@@ -1101,7 +1156,6 @@
       "element": "Fire",
       "scaling": "Defence A, Agility B",
       "obtained": true,
-      "future": true,
       "effects": [
         {
           "level": 4,
@@ -1116,7 +1170,8 @@
           "description": "Critical hits apply Burn."
         }
       ],
-      "notes": "Circular dependency as primary weapon — needs base 100% crit from Luck+Pictos first. Role in endgame build needs clarification."
+      "notes": "Rejected: L4 crit effect is redundant, as Lune is already at 100% crit.",
+      "rejected": true
     },
     {
       "name": "Angerim",
@@ -1337,7 +1392,8 @@
           "description": "With 4 active Dark Stains, any skill can consume them to deal 300% more damage."
         }
       ],
-      "notes": "Evaluated vs Kralim; not equipped. Dark Stain ramp-up incompatible with reserve role. Revisit if Lune moves to main team for sustained fights."
+      "notes": "Evaluated vs Kralim; not equipped. Rejected: Dark Stain ramp-up suits a sustained main-team role, not reserve.",
+      "rejected": true
     },
     {
       "name": "Painerim",
@@ -1387,6 +1443,29 @@
           "description": "Lightning Skills consume up to 100 Burn to deal 2% more damage per Burn consumed."
         }
       ]
+    },
+    {
+      "name": "Cleim",
+      "level": 33,
+      "power": null,
+      "element": "Light",
+      "scaling": "Agility A, Luck S",
+      "obtained": true,
+      "effects": [
+        {
+          "level": 4,
+          "description": "Damage can't be reduced, blocked, or absorbed by Elemental Affinities."
+        },
+        {
+          "level": 10,
+          "description": "An ethereal Sword deals Light damage on any damage dealt with Skills."
+        },
+        {
+          "level": 20,
+          "description": "Starting a turn with 1 Earth, 1 Fire, 1 Ice, and 1 Lightning Stain doubles damage dealt this turn."
+        }
+      ],
+      "notes": "Obtained after defeating Clea Unleashed (post-game). Lune's best weapon."
     }
   ],
   "Monoco": [
@@ -1420,7 +1499,6 @@
       "element": "Moon",
       "scaling": "Vitality B, Agility A",
       "obtained": true,
-      "rejected": true,
       "effects": [
         {
           "level": 4,

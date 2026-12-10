@@ -35,7 +35,7 @@ Fetch that file only when reviewing specific past errors.
 - **Progress:**
   - Act 3, Phase 4.
   - Characters: Maelle L99, Verso L99, Sciel L99, Lune L99, Monoco L99.
-  - Current area: Endless Tower.
+  - Current area: Post-game.
 <!-- GENERATED:END -->
   - For detailed progression plan, see [`overview/progress.md`](progress.md)
 
@@ -51,7 +51,7 @@ Fetch that file only when reviewing specific past errors.
 | [Maelle](../characters/maelle.md) | 99    | Primary DPS                  | Lithum (33)   | Energising Turn, Empowering Break, Shortcut            | 521/521 |
 | [Verso](../characters/verso.md)   | 99    | Endgame main DPS             | Simoso (33)   | Alternating Critical, Quick Break, Energising Stun     | 469/469 |
 | [Sciel](../characters/sciel.md)   | 99    | Pure support                 | Litheson (33) | Energy Master, Breaking Death, Powerful Revive         | 326/326 |
-| [Lune](../characters/lune.md)     | 99    | DPS / healer (reserve)       | Kralim (33)   | Clea's Life, Sweet Kill, Rush On Powerful              | 461/461 |
+| [Lune](../characters/lune.md)     | 99    | DPS / healer (reserve)       | Cleim (33)    | Clea's Life, Sweet Kill, Rush On Powerful              | 461/461 |
 | [Monoco](../characters/monoco.md) | 99    | Break + AP support (reserve) | Joyaro (33)   | Augmented First Strike, Charging Critical, Pro Retreat | 348/348 |
 <!-- GENERATED:END -->
 

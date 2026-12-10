@@ -116,12 +116,12 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 | Breaking Counter    | Added  | 3  | Support expansion. 50% increased Break damage on Counterattack.                                                                                                                                  |
 | Exposing Break      | Added  | 5  | Support expansion. Apply Defenceless on Breaking a target - sets up the next hit against that enemy with a damage boost compounding the Break bonus itself.                                      |
 | Recovery            | Added  | 10 | Support expansion. Recovers 10% Health on turn start. Passive self-heal - practical substitute for Clea's Life given Sciel spends turns on Fortune's Fury/Intervention rather than self-healing. |
-| Accelerating Heal   | Added  | 5  | Personal addition. Healing an ally also applies Rush for 1 turn.                                                                                                                                 |
+| Accelerating Heal   | Added  | 5  | Personal addition. Healing an ally also applies Rush for 1 turn. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it.                                                |
 | Charging Alteration | Added  | 10 | Personal addition. +10% Gradient Charge on applying a Buff, once per turn - fires regularly given Sciel's buff-heavy turns.                                                                      |
-| Energising Heal     | Added  | 10 | Personal addition. +2 AP on healing an ally.                                                                                                                                                     |
-| Gradient Break      | Added  | 5  | Personal addition. +50% Gradient Charge on Breaking a target - charges Fortune's Fury gauge.                                                                                                     |
+| Energising Heal     | Added  | 10 | Personal addition. +2 AP on healing an ally. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it.                                                                    |
+| Gradient Break      | Added  | 5  | Personal addition. +50% Gradient Charge on Breaking a target - charges Gradient skills.                                                                                                          |
 | Healing Tint Energy | Added  | 1  | Personal addition. Healing Tints also give 1 AP.                                                                                                                                                 |
-| Protecting Heal     | Added  | 5  | Personal addition. Shell on healing an ally.                                                                                                                                                     |
+| Protecting Heal     | Added  | 5  | Personal addition. Shell on healing an ally. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it.                                                                    |
 | Powerful Revive     | Added  | —  | Free from Pictos. Apply Powerful for 3 turns when revived - synergy with repeated revives in long boss fights.                                                                                   |
 <!-- GENERATED:END -->
 
@@ -131,7 +131,7 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 | Lumina              | LP | Notes                                                                                                                                                                                            |
 |---------------------|----|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | AP Discount         | 30 | Reduces skill AP cost by 1.                                                                                                                                                                      |
-| Accelerating Heal   | 5  | Personal addition. Healing an ally also applies Rush for 1 turn.                                                                                                                                 |
+| Accelerating Heal   | 5  | Personal addition. Healing an ally also applies Rush for 1 turn. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it.                                                |
 | Aegis Revival       | 5  | +1 Shield on being revived.                                                                                                                                                                      |
 | Base Shield         | 20 | Grants 1 Shield HP buffer per turn.                                                                                                                                                              |
 | Breaker             | 10 | 25% increased Break damage.                                                                                                                                                                      |
@@ -144,19 +144,19 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 | Cheater             | 40 | Extra turn after using a skill, once per turn.                                                                                                                                                   |
 | Critical Break      | 5  | 25% increased Break damage on Critical hits.                                                                                                                                                     |
 | Dodger              | 1  | Gain 1 AP on Perfect Dodge. Once per turn.                                                                                                                                                       |
-| Energising Heal     | 10 | Personal addition. +2 AP on healing an ally.                                                                                                                                                     |
+| Energising Heal     | 10 | Personal addition. +2 AP on healing an ally. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it.                                                                    |
 | Energising Start I  | 5  | +1 AP on battle start. Boosted by Energy Master.                                                                                                                                                 |
 | Energising Turn     | 20 | +1 AP on turn start. Main AP flow generator; boosted by Energy Master.                                                                                                                           |
 | Energy Master       | —  | FREE from Energy Master Pictos                                                                                                                                                                   |
 | Exposing Break      | 5  | Support expansion. Apply Defenceless on Breaking a target - sets up the next hit against that enemy with a damage boost compounding the Break bonus itself.                                      |
 | First Strike        | 10 | Act first in battle.                                                                                                                                                                             |
-| Gradient Break      | 5  | Personal addition. +50% Gradient Charge on Breaking a target - charges Fortune's Fury gauge.                                                                                                     |
+| Gradient Break      | 5  | Personal addition. +50% Gradient Charge on Breaking a target - charges Gradient skills.                                                                                                          |
 | Healing Tint Energy | 1  | Personal addition. Healing Tints also give 1 AP.                                                                                                                                                 |
 | Marking Shots       | 3  | 20% chance to apply Mark on Free Aim shot.                                                                                                                                                       |
 | Painted Power       | 5  | Damage can exceed 9,999. Essential for all characters from Act 3 onwards.                                                                                                                        |
 | Powerful Revive     | —  | FREE from Powerful Revive Pictos                                                                                                                                                                 |
 | Protecting Death    | 5  | Allies gain Shell on death.                                                                                                                                                                      |
-| Protecting Heal     | 5  | Personal addition. Shell on healing an ally.                                                                                                                                                     |
+| Protecting Heal     | 5  | Personal addition. Shell on healing an ally. Pairs with a healing skill such as Grim Harvest; Healing Tints don't trigger it.                                                                    |
 | Recovery            | 10 | Support expansion. Recovers 10% Health on turn start. Passive self-heal - practical substitute for Clea's Life given Sciel spends turns on Fortune's Fury/Intervention rather than self-healing. |
 | SOS Power           | 5  | Apply Powerful when falling below 50% Health.                                                                                                                                                    |
 | SOS Rush            | 5  | Apply Rush when falling below 50% Health.                                                                                                                                                        |
@@ -180,7 +180,7 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 | Skill             | AP | Charge | Equipped | Notes                                                                                                                        |
 |-------------------|----|--------|----------|------------------------------------------------------------------------------------------------------------------------------|
 | Delaying Slash    | 6  | Moon   | ✅        | High single-target Dark damage. Consumes Foretell for increased damage. Delays target's next turn.                           |
-| Final Path        | 9  | Sun    | ✅        | High damage, applies 10 Foretell in one turn. Fast route to big Plentiful Harvest.                                           |
+| Final Path        | 9  | Sun    | ✅        | Extreme single-target Dark damage, 1 hit. Applies 10 Foretell. Can Break. Fast route to big Plentiful Harvest.               |
 | Fortune's Fury    | 5  | Sun    | ✅        | Doubles one ally's damage for their next turn. Must be used before target acts.                                              |
 | Intervention      | 5  | Moon   | ✅        | Grants targeted ally an immediate extra turn + 4 AP (Greater Rush).                                                          |
 | Plentiful Harvest | 4  | Moon   | ✅        | Consumes all Foretell on target → 1 AP per stack, split between party. 5 stacks = +2/+2/+1; 10 stacks = +3/+3/+4.            |
@@ -196,11 +196,11 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 | Searing Bond      | 4  | Sun    | ❌        | Medium single-target Dark, 1 hit. Applies 5 Foretell. Also deals damage and applies Foretell to every other Burning enemy.   |
 | Twilight Dance    | 9  | Moon   | ❌        | High single-target Dark damage in Twilight state. Consumes Foretell. Extends Twilight duration by 1 turn.                    |
 | Twilight Slash    | 2  | Sun    | ❌        | Low single-target Physical damage. Applies 2 Foretell.                                                                       |
-| Card Weaver       | —  | —      | ❌        |                                                                                                                              |
-| Marking Card      | —  | —      | ❌        |                                                                                                                              |
-| Rush              | —  | —      | ❌        |                                                                                                                              |
-| Our Sacrifice     | —  | —      | ❌        |                                                                                                                              |
-| Spectral Sweep    | —  | —      | ❌        |                                                                                                                              |
+| Card Weaver       | 3  | Sun    | ❌        | Low single-target Physical damage, 1 hit. Propagates target's Foretell to all enemies. Plays a second turn.                  |
+| Marking Card      | 3  | Sun    | ❌        | Medium single-target Dark damage, 2 hits. Applies Mark and 3 Foretell.                                                       |
+| Rush              | 3  | Sun    | ❌        | Applies Rush to 1-3 allies for 3 turns.                                                                                      |
+| Our Sacrifice     | 4  | Moon   | ❌        | Extreme Dark damage to all enemies, 1 hit. Absorbs allies' Health and enemies' Foretell to deal increased damage.            |
+| Spectral Sweep    | 7  | Sun    | ❌        | Medium single-target damage, 2 to 6 hits, uses weapon's element. Applies 1 Foretell per hit; critical hits apply 1 more.     |
 <!-- GENERATED:END -->
 
 *Target loadout once Grim Harvest confirmed available: Fortune's Fury, Intervention, Plentiful Harvest, Final Path, Twilight Dance, Grim Harvest.*

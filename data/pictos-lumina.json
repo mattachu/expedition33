@@ -590,7 +590,12 @@
       "effect": "+5% of a Gradient Charge on hitting a Stunned enemy.",
       "lp_cost": 5,
       "obtained": true,
-      "equipped_by": null
+      "equipped_by": null,
+      "level": 16,
+      "stats": {
+        "health": 922,
+        "speed": 182
+      }
     },
     {
       "name": "Charging Tint",
@@ -1311,7 +1316,7 @@
       "stats": {
         "health": 4970
       },
-      "notes": "Long-term holder TBD: Maelle (AP synergy with Lithum rotation) vs Sciel (health boost). Decided after Lumina file complete."
+      "notes": "Held by Sciel."
     },
     {
       "name": "Enfeebling Attack",
@@ -1469,7 +1474,7 @@
       "level": 28,
       "stats": {
         "speed": 546,
-        "crit": 32
+        "crit": "32%"
       }
     },
     {
@@ -2648,7 +2653,7 @@
       "stats": {
         "crit": "66%"
       },
-      "notes": "Verso's Drafts"
+      "notes": "Verso's Drafts. Alternative for a multi-hit build (e.g. Maelle with Sword Ballet); conflicts with the low-health builds' large first-hit bonuses."
     },
     {
       "name": "Frenzy",
@@ -3045,58 +3050,6 @@
       "notes": "Unified core set, applied to all five characters."
     }
   },
-  "candidates_for_review": [
-    {
-      "name": "Feint",
-      "lp": 15,
-      "notes": "For multi-hit characters, it can give a big boost, but blocks single-hit attacks and doesn't give much more than Frenzy and Double Third together."
-    },
-    {
-      "name": "Powerful On Shell",
-      "lp": 10,
-      "notes": "Get all status effects for the price of one."
-    },
-    {
-      "name": "Rush On Powerful",
-      "lp": 10,
-      "notes": "Get all status effects for the price of one."
-    },
-    {
-      "name": "Shell On Rush",
-      "lp": 10,
-      "notes": "Get all status effects for the price of one."
-    },
-    {
-      "name": "Greater Powerful",
-      "lp": 10,
-      "notes": "Make status effects better."
-    },
-    {
-      "name": "Greater Rush",
-      "lp": 10,
-      "notes": "Make status effects better."
-    },
-    {
-      "name": "Greater Shell",
-      "lp": 10,
-      "notes": "Make status effects better."
-    },
-    {
-      "name": "Longer Powerful",
-      "lp": 10,
-      "notes": "Make status effects better."
-    },
-    {
-      "name": "Longer Rush",
-      "lp": 10,
-      "notes": "Make status effects better."
-    },
-    {
-      "name": "Longer Shell",
-      "lp": 10,
-      "notes": "Make status effects better."
-    }
-  ],
   "situational_lumina": [
     {
       "name": "Anti-Blight",
@@ -3111,7 +3064,7 @@
     {
       "name": "Anti-Freeze",
       "lp": 15,
-      "notes": "All characters — vs bosses applying Freeze. LP cost unconfirmed."
+      "notes": "All characters — vs bosses applying Freeze."
     },
     {
       "name": "Draining Cleanse",

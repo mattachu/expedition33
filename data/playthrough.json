@@ -1,7 +1,7 @@
 {
   "act": 3,
   "phase": 4,
-  "current_area": "Endless Tower",
+  "current_area": "Post-game",
   "active_party": [
     "Maelle",
     "Verso",
@@ -183,6 +183,11 @@
       "id": "endless_tower_dlc",
       "label": "Endless Tower DLC superbosses (4 including Clea Unleashed, Simon the Divergent Star — accessed via Tower canvases after beating originals; added by Thank You Update)",
       "done": true
+    },
+    {
+      "id": "weapon_levelling",
+      "label": "Level all weapons to 33 (Chroma Catalyst farming)",
+      "done": false
     }
   ]
 }

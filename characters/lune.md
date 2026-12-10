@@ -146,18 +146,18 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 | Dead Energy II         | Added  | 2  | DPS expansion. +3 AP on killing an enemy (stacks with Dead Energy I).                                                                                            |
 | Double Third           | Added  | 10 | DPS expansion. Every 3rd hit deals double damage. Fires on hits 3/6/9/12 of 12-hit Lightning Dance.                                                              |
 | Empowering Dodge       | Added  | 5  | DPS expansion. 5% increased damage per consecutive dodge, stacks to 10. Parry does not reset the stack.                                                          |
-| First Offensive        | Added  | 5  | DPS expansion. 50% increased damage on first hit dealt, once per battle.                                                                                         |
+| First Offensive        | Added  | 5  | DPS expansion. 50% increased damage on first hit dealt and taken, once per battle.                                                                               |
 | Frenzy                 | Added  | 20 | DPS expansion. Each successive Skill hit deals 10% more damage. Major multiplier on 12-hit Lightning Dance with 3-stain consumption (x5 base damage multiplier). |
 | Glass Cannon           | Added  | 10 | DPS expansion. 25% increased damage, 25% increased damage taken. Risk mitigated by Clea's Life maintaining full HP each clean turn.                              |
 | Immaculate             | Added  | 10 | DPS expansion. 30% increased damage until first hit received.                                                                                                    |
 | Powerful Shield        | Added  | 5  | DPS expansion. 10% increased damage per Shield Point on self.                                                                                                    |
-| Warming Up             | Added  | 15 | DPS expansion. Damage increases with each attack, up to 20% at 5 stacks.                                                                                         |
+| Warming Up             | Added  | 15 | DPS expansion. 5% increased damage per turn, up to 25% at 5 stacks.                                                                                              |
 | Clea's Life            | Added  | —  | Full-health expansion. Free from Pictos. Restore to full Health on turn start if no damage taken.                                                                |
 | Full Strength          | Added  | 15 | Full-health expansion. 25% increased damage at full Health. Maintained by Clea's Life restoring full HP each clean turn.                                         |
-| Accelerating Heal      | Added  | 5  | Personal addition. Healing an ally also applies Rush for 1 turn.                                                                                                 |
+| Accelerating Heal      | Added  | 5  | Personal addition. Healing an ally also applies Rush for 1 turn. Typhoon's heal-over-time is thought to trigger it (unconfirmed).                                |
 | Breaking Attack        | Added  | 10 | Personal addition. Apply Break damage on base attack if Break bar full.                                                                                          |
 | Energising Burn        | Added  | 10 | Personal addition. +1 AP on applying Burn, once per turn - fires on Hell setup turn.                                                                             |
-| Protecting Heal        | Added  | 5  | Personal addition. Shell on healing an ally.                                                                                                                     |
+| Protecting Heal        | Added  | 5  | Personal addition. Shell on healing an ally. Typhoon's heal-over-time is thought to trigger it (unconfirmed).                                                    |
 | Sweet Kill             | Added  | —  | Free from Pictos. Recover 50% Health on killing an enemy - synergy with Lightning Dance securing kills, supports Full Strength uptime.                           |
 | Rush On Powerful       | Added  | —  | Free from Pictos. Apply Rush on applying Powerful.                                                                                                               |
 <!-- GENERATED:END -->
@@ -168,7 +168,7 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 | Lumina                 | LP | Notes                                                                                                                                                            |
 |------------------------|----|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | AP Discount            | 30 | Reduces skill AP cost by 1.                                                                                                                                      |
-| Accelerating Heal      | 5  | Personal addition. Healing an ally also applies Rush for 1 turn.                                                                                                 |
+| Accelerating Heal      | 5  | Personal addition. Healing an ally also applies Rush for 1 turn. Typhoon's heal-over-time is thought to trigger it (unconfirmed).                                |
 | Aegis Revival          | 5  | +1 Shield on being revived.                                                                                                                                      |
 | Augmented First Strike | 5  | DPS expansion. 50% increased damage on first hit, once per battle.                                                                                               |
 | Base Shield            | 20 | Grants 1 Shield HP buffer per turn.                                                                                                                              |
@@ -191,7 +191,7 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 | Energising Start I     | 5  | +1 AP on battle start. Boosted by Energy Master.                                                                                                                 |
 | Energising Turn        | 20 | +1 AP on turn start. Main AP flow generator; boosted by Energy Master.                                                                                           |
 | Energy Master          | 40 | Every AP gain is increased by 1.                                                                                                                                 |
-| First Offensive        | 5  | DPS expansion. 50% increased damage on first hit dealt, once per battle.                                                                                         |
+| First Offensive        | 5  | DPS expansion. 50% increased damage on first hit dealt and taken, once per battle.                                                                               |
 | First Strike           | 10 | Act first in battle.                                                                                                                                             |
 | Frenzy                 | 20 | DPS expansion. Each successive Skill hit deals 10% more damage. Major multiplier on 12-hit Lightning Dance with 3-stain consumption (x5 base damage multiplier). |
 | Full Strength          | 15 | Full-health expansion. 25% increased damage at full Health. Maintained by Clea's Life restoring full HP each clean turn.                                         |
@@ -201,7 +201,7 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 | Painted Power          | 5  | Damage can exceed 9,999. Essential for all characters from Act 3 onwards.                                                                                        |
 | Powerful Shield        | 5  | DPS expansion. 10% increased damage per Shield Point on self.                                                                                                    |
 | Protecting Death       | 5  | Allies gain Shell on death.                                                                                                                                      |
-| Protecting Heal        | 5  | Personal addition. Shell on healing an ally.                                                                                                                     |
+| Protecting Heal        | 5  | Personal addition. Shell on healing an ally. Typhoon's heal-over-time is thought to trigger it (unconfirmed).                                                    |
 | Rush On Powerful       | —  | FREE from Rush On Powerful Pictos                                                                                                                                |
 | SOS Power              | 5  | Apply Powerful when falling below 50% Health.                                                                                                                    |
 | SOS Rush               | 5  | Apply Rush when falling below 50% Health.                                                                                                                        |
@@ -212,7 +212,7 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 | Survivor               | 20 | Survive fatal damage with 1 Health, once per battle.                                                                                                             |
 | Sweet Kill             | —  | FREE from Sweet Kill Pictos                                                                                                                                      |
 | Teamwork               | 5  | 10% increased damage while all allies are alive.                                                                                                                 |
-| Warming Up             | 15 | DPS expansion. Damage increases with each attack, up to 20% at 5 stacks.                                                                                         |
+| Warming Up             | 15 | DPS expansion. 5% increased damage per turn, up to 25% at 5 stacks.                                                                                              |
 <!-- GENERATED:END -->
 
 ---
@@ -220,21 +220,21 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 ## Skills
 
 <!-- GENERATED:START characters:Lune:skills -->
-**Currently equipped (6):** Elemental Genesis, Healing Light, Hell, Lightning Dance, Terraquake, Thermal Transfer
+**Currently equipped (6):** Elemental Genesis, Elemental Trick, Hell, Lightning Dance, Terraquake, Typhoon
 
 | Skill             | AP | Stains Generated     | Equipped | Notes                                                                                                                                                                         |
 |-------------------|----|----------------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Elemental Genesis | 4  | —                    | ✅        | Extreme damage to all enemies, 8 hits. Each hit deals random element damage. Requires Lightning, Earth, Fire and Ice Stains.                                                  |
-| Healing Light     | 3  | Light                | ✅        | Heals targeted ally 30–50% HP and dispels all status effects. Consumes Earth Stain ×2 for 0 AP cost. Generates Light Stain.                                                   |
+| Elemental Trick   | 3  | —                    | ✅        | Low single-target Ice, Fire, Lightning, and Earth damage, 4 hits. Critical hits generate the corresponding Stain.                                                             |
 | Hell              | 9  | Fire, Light          | ✅        | Very high Fire AoE, 2 hits. Applies 5 Burn per hit. Deals self-damage if failed. Consumes Ice, Earth and Lightning Stains for greatly increased damage (×3).                  |
 | Lightning Dance   | 7  | Lightning, Light     | ✅        | Very high single-target Lightning damage, 6 hits. Crits trigger an additional hit. Consumes Earth, Ice and Fire Stains for greatly increased damage (×5).                     |
 | Terraquake        | 5  | Earth, Light         | ✅        | Earth AoE + deals Earth and Break damage to all enemies every turn for 3 turns. Increases all Break damage received by 50%. Consumes Lightning Stain ×2 to extend to 5 turns. |
-| Thermal Transfer  | 2  | Ice                  | ✅        | Low single-target Ice damage, 2 hits. Gains 4 AP if target is Burning. Consumes Earth Stain ×2: Play a second turn.                                                           |
+| Typhoon           | 8  | Ice, Light           | ✅        | Ice AoE + on turn start deals high Ice damage to all enemies and heals allies 20% HP for 3 turns. Consumes Earth Stain ×2 to extend to 5 turns.                               |
 | Crustal Crush     | 7  | Earth, Light         | ❌        | High single-target Earth damage + Break damage, 5 hits. Consumes Lightning Stain ×2 for increased damage (×3).                                                                |
 | Earth Rising      | 3  | Earth                | ❌        | Low Earth AoE, 1 hit. Consumes Lightning Stain for increased damage (×1.5).                                                                                                   |
 | Electrify         | 1  | Lightning, Lightning | ❌        | Low single-target Lightning damage, 3 hits. Crits trigger an additional hit. Consumes Fire Stain to generate Light Stain.                                                     |
-| Elemental Trick   | 3  | —                    | ❌        | Low single-target Ice, Fire, Lightning, and Earth damage, 4 hits. Critical hits generate the corresponding Stain.                                                             |
 | Fire Rage         | 5  | Fire, Light          | ❌        | Increasingly high Fire AoE every turn until Lune receives damage. Stuns itself if interrupted. Consumes Ice Stain ×2 for increased damage (×2).                               |
+| Healing Light     | 3  | Light                | ❌        | Heals targeted ally 30–50% HP and dispels all status effects. Consumes Earth Stain ×2 for 0 AP cost. Generates Light Stain.                                                   |
 | Ice Lance         | 4  | Ice, Light           | ❌        | Medium single-target Ice damage, 1 hit. Slows target 3 turns. Consumes Earth Stain for increased damage (×1.5).                                                               |
 | Immolation        | 2  | Fire                 | ❌        | Low single-target Fire damage, 1 hit. Applies 3 Burn. Applies 2 more Burn if target is Marked. Consumes Ice Stain for increased damage (×1.5).                                |
 | Mayhem            | 3  | —                    | ❌        | Consumes all Stains to deal high elemental damage, 1–4 hits. Can Break if 4 Stains consumed.                                                                                  |
@@ -243,7 +243,7 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 | Rockslide         | 5  | Earth, Light         | ❌        | Medium single-target Earth damage, 2 hits. Can Break. Consumes Lightning, Ice and Fire Stains for greatly increased damage (×5).                                              |
 | Thunderfall       | 5  | Lightning, Light     | ❌        | Medium Lightning damage to random enemies, 2–6 hits. Crits trigger an additional hit. Consumes Fire Stain for increased damage (×1.5).                                        |
 | Wildfire          | 4  | Fire, Light          | ❌        | Medium Fire AoE, 1 hit. Applies 3 Burn. Consumes Ice Stain ×2 for increased damage (×2).                                                                                      |
-| Typhoon           | 8  | Ice, Light           | ❌        | Ice AoE + on turn start deals high Ice damage to all enemies and heals allies 20% HP for 3 turns. Consumes Earth Stain ×2 to extend to 5 turns.                               |
+| Thermal Transfer  | 2  | Ice                  | ❌        | Low single-target Ice damage, 2 hits. Gains 4 AP if target is Burning. Consumes Earth Stain ×2: Play a second turn.                                                           |
 <!-- GENERATED:END -->
 
 ---

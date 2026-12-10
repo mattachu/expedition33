@@ -62,7 +62,7 @@ See [`overview/pictos-lumina-summary.md`](../overview/pictos-lumina-summary.md) 
 | ✓ | Breaking Slow | 25% increased Break damage against Slowed enemies. | 5 |  |  |  |
 | ✓ | Fueling Break | Breaking a target doubles its Burn amount. | 5 | Speed: 507, Crit: 31% |  |  |
 | ✓ | Gradient Break | +50% of a Gradient Charge on Breaking a target. | 5 | Speed: 434, Crit: 28% |  | gradient |
-| ✓ | Gradient Breaker | 50% increased Break damage with Gradient Attacks. | 5 | Speed: 546, Crit: 32 |  | gradient |
+| ✓ | Gradient Breaker | 50% increased Break damage with Gradient Attacks. | 5 | Speed: 546, Crit: 32% |  | gradient |
 | ✓ | Longer Break | Breaks last 1 more turn but the target can't be Broken twice. | 10 | Health: 2757, Defence: 786, Speed: 279 |  |  |
 | ✓ | Quick Break | Play again on Breaking a target. | 3 | Speed: 672, Crit: 36% | Verso |  |
 | ✓ | Staggering Attack | 50% increased Break damage on Base Attack. | 1 |  |  |  |
@@ -164,7 +164,7 @@ See [`overview/pictos-lumina-summary.md`](../overview/pictos-lumina-summary.md) 
 | ✓ | Charging Counter | +10% of a Gradient Charge on Counterattack. | 10 |  |  |  |
 | ✓ | Charging Critical | +20% of a Gradient Charge on Critical Hit. Once per turn. | 10 | Defence: 1891, Crit: 35% | Monoco |  |
 | ✓ | Charging Mark | +20% of a Gradient Charge on hitting a Marked target. Once per turn. | 10 |  |  | mark |
-| ✓ | Charging Stun | +5% of a Gradient Charge on hitting a Stunned enemy. | 5 |  |  |  |
+| ✓ | Charging Stun | +5% of a Gradient Charge on hitting a Stunned enemy. | 5 | Health: 922, Speed: 182 |  |  |
 | ✓ | Charging Tint | +5% of a Gradient Charge on using an item. | 2 |  |  | support |
 | ✓ | Charging Weakness | +15% of a Gradient Charge on hitting a Weakness. Once per turn. | 5 |  |  |  |
 | ✓ | Gradient Parry | +5% of a Gradient charge on Parry. | 10 | Speed: 557, Crit: 32% |  |  |

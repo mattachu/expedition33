@@ -149,12 +149,12 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 | Dead Energy II         | Added  | 2  | DPS expansion. +3 AP on killing an enemy (stacks with Dead Energy I).                                                                                                                                                    |
 | Double Third           | Added  | 10 | DPS expansion. Every 3rd hit deals double damage. Fires on hits 3/6/9/12 of 13-hit Steeled Strike.                                                                                                                       |
 | Empowering Dodge       | Added  | 5  | DPS expansion. 5% increased damage per consecutive dodge, stacks to 10. Parry does not reset the stack.                                                                                                                  |
-| First Offensive        | Added  | 5  | DPS expansion. 50% increased damage on first hit dealt, once per battle.                                                                                                                                                 |
+| First Offensive        | Added  | 5  | DPS expansion. 50% increased damage on first hit dealt and taken, once per battle.                                                                                                                                       |
 | Frenzy                 | Added  | 20 | DPS expansion. Each successive Skill hit deals 10% more damage. Major multiplier on 13-hit Steeled Strike.                                                                                                               |
 | Glass Cannon           | Added  | 10 | DPS expansion. 25% increased damage, 25% increased damage taken.                                                                                                                                                         |
 | Immaculate             | Added  | 10 | DPS expansion. 30% increased damage until first hit received.                                                                                                                                                            |
 | Powerful Shield        | Added  | 5  | DPS expansion. 10% increased damage per Shield Point on self.                                                                                                                                                            |
-| Warming Up             | Added  | 15 | DPS expansion. Damage increases with each attack, up to 20% at 5 stacks.                                                                                                                                                 |
+| Warming Up             | Added  | 15 | DPS expansion. 5% increased damage per turn, up to 25% at 5 stacks.                                                                                                                                                      |
 | At Death's Door        | Added  | 5  | Low-health expansion. 50% increased damage below 10% HP. Active permanently while at 1 HP from Overload.                                                                                                                 |
 | Confident Fighter      | Added  | 15 | Low-health expansion. 30% increased damage, cannot be healed.                                                                                                                                                            |
 | In Medias Res          | Added  | 10 | Low-health expansion. +3 Shields at battle start, max Health halved. HP penalty irrelevant at 1 HP from Overload.                                                                                                        |
@@ -199,7 +199,7 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 | Energising Turn        | 20 | +1 AP on turn start. Main AP flow generator; boosted by Energy Master.                                                                                                                                                   |
 | Energy Master          | 40 | Every AP gain is increased by 1.                                                                                                                                                                                         |
 | Exposing Break         | 5  | Personal addition. Apply Defenceless on Breaking a target - synergy with Energising Break and sets up End Bringer.                                                                                                       |
-| First Offensive        | 5  | DPS expansion. 50% increased damage on first hit dealt, once per battle.                                                                                                                                                 |
+| First Offensive        | 5  | DPS expansion. 50% increased damage on first hit dealt and taken, once per battle.                                                                                                                                       |
 | First Strike           | 10 | Act first in battle.                                                                                                                                                                                                     |
 | Frenzy                 | 20 | DPS expansion. Each successive Skill hit deals 10% more damage. Major multiplier on 13-hit Steeled Strike.                                                                                                               |
 | Glass Cannon           | 10 | DPS expansion. 25% increased damage, 25% increased damage taken.                                                                                                                                                         |
@@ -219,7 +219,7 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 | Shortcut               | 5  | Immediately play when falling below 30% Health. Once per battle.                                                                                                                                                         |
 | Survivor               | 20 | Survive fatal damage with 1 Health, once per battle.                                                                                                                                                                     |
 | Teamwork               | 5  | 10% increased damage while all allies are alive.                                                                                                                                                                         |
-| Warming Up             | 15 | DPS expansion. Damage increases with each attack, up to 20% at 5 stacks.                                                                                                                                                 |
+| Warming Up             | 15 | DPS expansion. 5% increased damage per turn, up to 25% at 5 stacks.                                                                                                                                                      |
 <!-- GENERATED:END -->
 
 ---
@@ -229,31 +229,31 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 <!-- GENERATED:START characters:Verso:skills -->
 **Currently equipped (6):** End Bringer, Light Holder, Perfect Break, Phantom Stars, Steeled Strike, Overload
 
-| Skill             | AP              | Rank Bonus                           | Equipped | Notes                                                                                    |
-|-------------------|-----------------|--------------------------------------|----------|------------------------------------------------------------------------------------------|
-| End Bringer       | 9               | A: Can reapply stun on broken target | ✅        | Extreme Physical damage, 6 hits. Increased damage if target Stunned.                     |
-| Light Holder      | 4               | A: +2 AP                             | ✅        | Medium Light damage, 5 hits. Gains +1 Rank at completion.                                |
-| Perfect Break     | 7 (5 at Rank B) | B: Reduced AP cost                   | ✅        | Very high Light damage. Can Break. Rank S on Break.                                      |
-| Phantom Stars     | 9 (5 at Rank S) | S: Reduced AP cost                   | ✅        | AoE multi-hit all enemies. Trash fights only — useless in 1v1.                           |
-| Steeled Strike    | 9               | S: Increased damage                  | ✅        | After 1 turn charge, extreme Physical damage. Interrupted if damage taken during charge. |
-| Overload          | —               | —                                    | ✅        |                                                                                          |
-| Assault Zero      | 3               | B: Increased damage                  | ❌        | Medium Physical single target.                                                           |
-| Berserk Slash     | 4               | C: Increased damage                  | ❌        | Medium Physical, 3 hits. Damage scales with missing HP.                                  |
-| Blitz             | 3               | B: Bonus only                        | ❌        | Insta-kills low-health enemies; otherwise deals damage.                                  |
-| Burden            | 1               | —                                    | ❌        | Removes status effects from all allies.                                                  |
-| Defiant Strike    | 3               | B: Increased damage                  | ❌        | 2-hit Physical, 100% Mark. Costs 30% current HP.                                         |
-| From Fire         | 4               | B: Increased damage                  | ❌        | Healing from Burn. Situational — only useful if enemies have burn.                       |
-| Leadership        | 3               | C: +1 more AP to allies              | ❌        | Extra AP to all allies.                                                                  |
-| Marking Shot      | 2               | C: Increased damage                  | ❌        | Low damage + 100% Mark. No HP cost.                                                      |
-| Paradigm Shift    | 1               | C: Bonus only                        | ❌        | Generates 1–3 AP. C Rank: bonus only. NOT a rank jump to S.                              |
-| Perfect Recovery  | 3               | C: 100% HP heal                      | ❌        | Heals Verso only. Non-functional with Chevalam.                                          |
-| Purification      | 5               | B: Increased damage                  | ❌        | Medium Light damage, 2 hits. Dispels self status effects.                                |
-| Quick Strike      | 2               | D: Gives more Perfection             | ❌        | Low Physical.                                                                            |
-| Strike Storm      | 7               | C: Crits give +2 Perfection          | ❌        | 5-hit high single-target weapon element.                                                 |
-| Ascending Assault | —               | —                                    | ❌        |                                                                                          |
-| Follow Up         | —               | —                                    | ❌        |                                                                                          |
-| Radiant Slash     | —               | —                                    | ❌        |                                                                                          |
-| Powerful          | —               | —                                    | ❌        |                                                                                          |
+| Skill             | AP              | Rank Bonus                           | Equipped | Notes                                                                                                        |
+|-------------------|-----------------|--------------------------------------|----------|--------------------------------------------------------------------------------------------------------------|
+| End Bringer       | 9               | A: Can reapply stun on broken target | ✅        | Extreme Physical damage, 6 hits. Increased damage if target Stunned.                                         |
+| Light Holder      | 4               | A: +2 AP                             | ✅        | Medium Light damage, 5 hits. Gains +1 Rank at completion.                                                    |
+| Perfect Break     | 7 (5 at Rank B) | B: Reduced AP cost                   | ✅        | Very high Light damage. Can Break. Rank S on Break.                                                          |
+| Phantom Stars     | 9 (5 at Rank S) | S: Reduced AP cost                   | ✅        | AoE multi-hit all enemies. Trash fights only — useless in 1v1.                                               |
+| Steeled Strike    | 9               | S: Increased damage                  | ✅        | After 1 turn charge, extreme Physical damage. Interrupted if damage taken during charge.                     |
+| Overload          | 6               | —                                    | ✅        | Increases Rank to A and refills all AP, but sets self-Health to 1.                                           |
+| Assault Zero      | 3               | B: Increased damage                  | ❌        | Medium Physical single target.                                                                               |
+| Berserk Slash     | 4               | C: Increased damage                  | ❌        | Medium Physical, 3 hits. Damage scales with missing HP.                                                      |
+| Blitz             | 3               | B: Bonus only                        | ❌        | Insta-kills low-health enemies; otherwise deals damage.                                                      |
+| Burden            | 1               | —                                    | ❌        | Removes status effects from all allies.                                                                      |
+| Defiant Strike    | 3               | B: Increased damage                  | ❌        | 2-hit Physical, 100% Mark. Costs 30% current HP.                                                             |
+| From Fire         | 4               | B: Increased damage                  | ❌        | Healing from Burn. Situational — only useful if enemies have burn.                                           |
+| Leadership        | 3               | C: +1 more AP to allies              | ❌        | Extra AP to all allies.                                                                                      |
+| Marking Shot      | 2               | C: Increased damage                  | ❌        | Low damage + 100% Mark. No HP cost.                                                                          |
+| Paradigm Shift    | 1               | C: Bonus only                        | ❌        | Generates 1–3 AP. C Rank: bonus only. NOT a rank jump to S.                                                  |
+| Perfect Recovery  | 3               | C: 100% HP heal                      | ❌        | Heals Verso only. Non-functional with Chevalam.                                                              |
+| Purification      | 5               | B: Increased damage                  | ❌        | Medium Light damage, 2 hits. Dispels self status effects.                                                    |
+| Quick Strike      | 2               | D: Gives more Perfection             | ❌        | Low Physical.                                                                                                |
+| Strike Storm      | 7               | C: Crits give +2 Perfection          | ❌        | 5-hit high single-target weapon element.                                                                     |
+| Ascending Assault | 5               | S: Costs 2 AP                        | ❌        | Low single-target damage, 1 hit, uses weapon's element. Increased damage at each cast.                       |
+| Follow Up         | 5               | S: Costs 2 AP                        | ❌        | Medium single-target Light damage, 1 hit. Damage increased for each Free Aim shot this turn, up to 10 times. |
+| Radiant Slash     | 2               | C: Increased damage                  | ❌        | Low Light damage to all enemies, 1 hit. Can Break.                                                           |
+| Powerful          | 3               | A: Duration increased to 5 turns     | ❌        | Applies Powerful to 1-3 allies for 3 turns. Gives 0-2 Perfection.                                            |
 <!-- GENERATED:END -->
 
 ---

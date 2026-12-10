@@ -94,7 +94,7 @@
     },
     {
       "name": "Phantom Strike",
-      "ap": 4,
+      "ap": 7,
       "description": "4-hit very high Void AoE. Switches to Defensive stance. Gives +35% of a Gradient Charge.",
       "stance_change": "Defensive"
     },
@@ -127,6 +127,18 @@
       "ap": 9,
       "description": "5-hit extreme single-target weapon element. Crits deal double damage. Primary Virtuose damage skill.",
       "stance_change": null
+    },
+    {
+      "name": "Pyrolyse",
+      "ap": 9,
+      "description": "Extreme single-target Fire damage, 3 hits. Applies 5 Burn per hit (2 more per hit in Offensive stance). Switches to Defensive stance.",
+      "stance_change": "Defensive"
+    },
+    {
+      "name": "Revenge",
+      "ap": 5,
+      "description": "High single-target Fire damage, 1 hit. Damage increased for each hit received since the previous turn. Can Break. Switches to Defensive stance.",
+      "stance_change": "Defensive"
     }
   ],
   "Verso": [
@@ -291,6 +303,47 @@
         "rank": "C",
         "effect": "Crits give +2 Perfection"
       }
+    },
+    {
+      "name": "Overload",
+      "ap": 6,
+      "description": "Increases Rank to A and refills all AP, but sets self-Health to 1."
+    },
+    {
+      "name": "Ascending Assault",
+      "ap": 5,
+      "description": "Low single-target damage, 1 hit, uses weapon's element. Increased damage at each cast.",
+      "rank_bonus": {
+        "rank": "S",
+        "effect": "Costs 2 AP"
+      }
+    },
+    {
+      "name": "Follow Up",
+      "ap": 5,
+      "description": "Medium single-target Light damage, 1 hit. Damage increased for each Free Aim shot this turn, up to 10 times.",
+      "rank_bonus": {
+        "rank": "S",
+        "effect": "Costs 2 AP"
+      }
+    },
+    {
+      "name": "Radiant Slash",
+      "ap": 2,
+      "description": "Low Light damage to all enemies, 1 hit. Can Break.",
+      "rank_bonus": {
+        "rank": "C",
+        "effect": "Increased damage"
+      }
+    },
+    {
+      "name": "Powerful",
+      "ap": 3,
+      "description": "Applies Powerful to 1-3 allies for 3 turns. Gives 0-2 Perfection.",
+      "rank_bonus": {
+        "rank": "A",
+        "effect": "Duration increased to 5 turns"
+      }
     }
   ],
   "Sciel": [
@@ -315,7 +368,7 @@
     {
       "name": "Final Path",
       "ap": 9,
-      "description": "High damage, applies 10 Foretell in one turn. Fast route to big Plentiful Harvest.",
+      "description": "Extreme single-target Dark damage, 1 hit. Applies 10 Foretell. Can Break. Fast route to big Plentiful Harvest.",
       "charge": "Sun"
     },
     {
@@ -394,6 +447,36 @@
       "name": "All Set",
       "ap": 6,
       "description": "Applies Shell, Powerful, and Rush to all allies for 3 turns.",
+      "charge": "Sun"
+    },
+    {
+      "name": "Card Weaver",
+      "ap": 3,
+      "description": "Low single-target Physical damage, 1 hit. Propagates target's Foretell to all enemies. Plays a second turn.",
+      "charge": "Sun"
+    },
+    {
+      "name": "Marking Card",
+      "ap": 3,
+      "description": "Medium single-target Dark damage, 2 hits. Applies Mark and 3 Foretell.",
+      "charge": "Sun"
+    },
+    {
+      "name": "Our Sacrifice",
+      "ap": 4,
+      "description": "Extreme Dark damage to all enemies, 1 hit. Absorbs allies' Health and enemies' Foretell to deal increased damage.",
+      "charge": "Moon"
+    },
+    {
+      "name": "Spectral Sweep",
+      "ap": 7,
+      "description": "Medium single-target damage, 2 to 6 hits, uses weapon's element. Applies 1 Foretell per hit; critical hits apply 1 more.",
+      "charge": "Sun"
+    },
+    {
+      "name": "Rush",
+      "ap": 3,
+      "description": "Applies Rush to 1-3 allies for 3 turns.",
       "charge": "Sun"
     }
   ],
