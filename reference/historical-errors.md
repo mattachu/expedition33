@@ -37,7 +37,7 @@ Active failure mode categories extracted from this log are maintained in Section
 31. **Shell and Shield confused:** Auto Shell gives 20% damage reduction for 3 turns (Shell). Base Shield gives 1 absorb-type defensive buffer per turn (Shield). Described as interchangeable at one point.
 32. **Confirmation bias on Monoco skills:** Accepted Évêque Spear and Chalier Combo immediately when Matt suggested them, without independent research. Both were later revised.
 33. **Compaction continuity overclaim:** After a compaction event mid-chat, Claude described the compaction summary as fully preserving all context. Some nuance is lost in compaction; this was slightly misleading.
-34. **Flying Manor incorrectly stated as required:** Claimed Flying Manor was a mandatory story chapter that must be completed before Renoir. Correct: it is optional. The only mandatory pre-Renoir story content is The Reacher. The final boss is fought inside Lumière at the end of that dungeon — not at the Monument.
+34. **Flying Manor incorrectly stated as required:** Claimed Flying Manor was a mandatory story chapter that must be completed before Renoir. Correct: it is optional. The only mandatory pre-Renoir story content is The Reacher.
 35. **Final boss location:** Said the Act 3 final fight was at the Monument. Correct: the final boss is fought inside Lumière at the end of that dungeon. The Monument fight was the Act 2 climax.
 36. **Joyaro drop location:** Said Joyaro drops exclusively from Flying Manor Lampmaster post-game. Correct: also drops from Ultimate Sakapatate in Endless Night Sanctuary (level 25), and is purchasable from a River of Life merchant.
 37. **Teamwork Lumina effect:** Said Teamwork gives AP when an ally uses a skill. Correct: passive damage bonus when the whole team is alive.
@@ -50,7 +50,7 @@ Active failure mode categories extracted from this log are maintained in Section
 44. **Unverified Crit cap treated as fact:** Incorrectly stated the crit cap was 99% without a verified source — stated as fact when it should have been flagged as uncertain.
 45. **Speed arithmetic error:** Wrote Verso Option Z speed as 3319 instead of 2319. The 3319 figure was from an earlier calculation (Cheater+BD+Confident = 2719) that was then incorrectly carried forward. Matt caught it.
 46. **Monoco HP error:** Claimed Monoco's HP would drop to 1930 when swapping Energising Turn for a new Pictos. Energising Turn contributes zero HP — HP stays at 4687 regardless. Matt caught it.
-47. **Sciel Resurrect claim:** Said Sciel has a Resurrect skill. She does not. Also said "she" when Sciel is the character being discussed but the correction is about the skill, not the pronoun.
+47. **Sciel Resurrect claim:** Said Sciel has a Resurrect skill. She does not.
 48. **Framework bias / not doing bottom-up analysis:** Initially worked from the Chat 7 framework's shortlist of candidate Pictos rather than querying the full JSON for highest stat boosts. Missed Augmented Counter I (the single highest HP+Crit Pictos in the pool) entirely. Matt caught this and pushed back: "it's suspicious that the Pictos I currently have selected just happen to be the best ones."
 49. **Turn counter lost:** Displayed "Turn 6" when the actual turn count was much higher. Turn counter became unreliable partway through the session.
 50. **Full Strength LP cost (Chat 13):** Stated as 10LP during Lumina planning discussion. Correct cost is 15LP, confirmed from in-game screenshot. Affected the CoL calculation; Matt applied the correct value in-game.

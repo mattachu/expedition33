@@ -324,6 +324,6 @@ Key notes:
 
 ## Compaction Handling
 
-If compaction is noticed during a session (earlier context is unavailable), Matt will trigger `!wrap` immediately. The end-of-session pass works from the transcript file rather than context memory, so compaction does not prevent a clean wrap. Section files that were written before compaction are already on disk; Claude reads them directly.
+If compaction is noticed during a session (earlier context is unavailable), Matt will trigger `!close` immediately, then `!wrap` in a new chat. The end-of-session pass works from the transcript file rather than context memory, so compaction does not prevent a clean wrap. Section files that were written before compaction are already on disk; Claude reads them directly.
 
 If the transcript file itself is incomplete due to compaction (turns missing before the last `!log`), note the gap in the index entry for the affected section and flag for Matt to review.

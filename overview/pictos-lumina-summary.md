@@ -24,11 +24,11 @@ Extra-turn effects (e.g. Quick Break's "play again on Break") do not stack — i
 
 ## 2. Lumina Mechanics
 
-Lumina are passive effects derived from Pictos. They apply the **effect only** — not the stat boosts. A character cannot equip the Lumina of a Pictos they already have equipped (the effect would be redundant and the game prevents it).
+Lumina are passive effects derived from Pictos. They apply the **effect only** — not the stat boosts. When a Pictos is equipped, its Lumina effect applies automatically at 0 LP and can't be added again as a Lumina.
 
 Each character has a pool of Lumina Points (LP). LP = character level by default. Permanently increase LP by spending Colour of Lumina items (1 Colour = 1 LP).
 
-Any Lumina costs 0 LP for a character who has that Pictos equipped — the stat boosts and the Lumina effect are both active from the Pictos, so there's no LP charge for the Lumina. For example, a character holding the Cheater Pictos gets the Cheater Lumina effect at no LP cost, rather than 40 LP. If characters hold a Pictos from the core set, they free up those LP to use on other Lumina.
+So the stat boosts and the Lumina effect are both active from the Pictos, with no LP charge. For example, a character holding the Cheater Pictos gets the Cheater Lumina effect at no LP cost, rather than 40 LP. If characters hold a Pictos from the core set, they free up those LP to use on other Lumina.
 
 Passive Lumina effects that trigger "on turn start" (e.g. Recovery: 10% health regen) fire on bonus turns granted by Cheater or Intervention, not only on normal turns.
 

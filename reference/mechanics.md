@@ -33,7 +33,7 @@ Gradient Skills are powerful abilities with effects ranging from damage to heali
 
 **The Gradient bar is shared across all characters.** All characters contribute charges to a single pool; using a Gradient Skill depletes the shared bar. This means spreading Charging Lumina across multiple characters (e.g. Charging Alteration on Sciel, Charging Critical on Maelle) builds the bar faster overall. The bar state persists across team switches.
 
-Individual character Gradient Skills are listed in each character file. Details for most characters are not yet confirmed in transcript — placeholders are in place.
+Individual character Gradient Skills are listed in each character file.
 
 ---
 
@@ -61,13 +61,13 @@ Pictos are collectible items (3 slots per character) giving stat boosts and effe
 
 Key rules: each Pictos is a unique copy (only one character can equip it); duplicates upgrade the existing copy; extra-turn effects don't stack (bonus turns can't trigger further bonus turns); passive "on turn start" effects fire on Cheater/Intervention bonus turns too; Pictos stat boosts cover Health, Defence, Speed, and Crit only — not Attack. For status immunity, add the relevant Lumina rather than swapping Pictos.
 
-**Lumina Point (LP) pools:** Each character's LP pool equals their level by default. Pools can be permanently increased by spending **Colour of Lumina** items (1 Colour = 1 LP per character). The increase is permanent and irreversible. Current stock: ~200 Colour of Lumina. Pools have already been expanded for main team members (Maelle 196, Verso 194, Sciel 176).
+**Lumina Point (LP) pools:** Each character's LP pool equals their level by default. Pools can be permanently increased by spending **Colour of Lumina** items (1 Colour = 1 LP per character). The increase is permanent and irreversible. LP pools are now over ~1,500 for every character, so LP no longer constrains choices; the recorded loadouts are the chosen builds rather than a live mirror of the game.
 
 **Full reference:**
 
 | File                                   | Purpose                                                                                         | When to read                                            |
 |----------------------------------------|-------------------------------------------------------------------------------------------------|---------------------------------------------------------|
-| `overview/pictos-lumina-summary.md`    | Full Pictos/Lumina mechanics, Core Lumina sets, per-character loadouts, situational, candidates | Any session involving Pictos/Lumina advice              |
+| `overview/pictos-lumina-summary.md`    | Full Pictos/Lumina mechanics, Core Lumina sets, per-character loadouts, situational          | Any session involving Pictos/Lumina advice              |
 | `reference/pictos-lumina-catalogue.md` | All Pictos grouped by category with effects and LP costs                                        | When browsing or searching the full catalogue           |
 | `data/pictos-lumina.json`              | Raw JSON — query directly for specific Pictos data                                              | When Claude needs to look up or modify specific entries |
 
@@ -80,6 +80,7 @@ Tints are consumable items, distinct from skills. There are three types: Healing
 **Important:** Pictos/Lumina effects that trigger "on applying a heal" or "on applying Shell" behave differently depending on source:
 - *Protecting Tint Lumina*: fires when a **Tint** is used — not when a healing skill is used.
 - *Protecting Heal Lumina*: fires when a **skill** heals an ally — not on Tint use.
+- *Other on-heal Lumina (Energising Heal, Accelerating Heal)*: likewise fire on skill heals, not on Healing Tints.
 
 "Can't be healed" effects (e.g. Chevalam Level 4, Confident, Confident Fighter) block active healing actions — Tints and healing skills. They do not block passive on-turn-start Lumina effects such as Recovery (10% health per turn start).
 
@@ -116,4 +117,3 @@ If the main party is fully wiped in a battle, the player can continue the battle
 1. **Standard death erasure:** Characters who die in Phase 3 are erased from the canvas and cannot be revived by allies. This applies throughout the fight, not only during the Phase 2 forced wipe. Second Chance (prevents knockdown entirely) counters this; Survivor (survives fatal hit at 1 HP) also counters it. A character erased after Second Chance fires and they are subsequently killed again cannot be revived.
 2. **Lumiere Strike final hit:** A specific attack that bypasses Second Chance and all revival effects entirely. The only counter is successfully parrying it.
 
-**Implication:** For Team 2 (reserve party entering Phase 3), death avoidance is critical. Survivor may be more valuable than Second Chance given that being erased after a Second Chance revival is possible.
