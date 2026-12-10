@@ -104,13 +104,39 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 - **Seeram** — Vitality + Agility. Can't reach Rank S. S-tier ONLY for End Bringer stunlock build. Purchased from Unfinished Cruler, Coastal Cave.
 
 ### Previous
-- **Lanceram** — Rank can't be lower than C
-- **Gaulteram** — Lose Perfection rather than Rank when hit
-- **Chevalam** (previous endgame weapon, replaced by Simoso at Chat 24)
-    - Physical, Agility S / Luck A.
-    - L4: Start battle at Rank S, can't be healed or gain Shields.
-    - L10: +20% damage per consecutive no-damage turn, up to 5× (Cheater turns stack this automatically).
-    - L20: Apply Rush at Rank S.
+<!-- GENERATED:START weapons:Verso:Lanceram -->
+- **Name:** Lanceram (33)
+- **Power:** *[unknown]*
+- **Element:** Physical
+- **Scaling:** Vitality S, Agility A
+- **Effects:**
+    - Level 4: Rank can't be lower than C.
+    - Level 10: Base Attack gives 4 Perfection.
+    - Level 20: Parrying gives 2 Perfection instead of 1.
+<!-- GENERATED:END -->
+- **Notes:** Early-game weapon; its L4 effect set the Rank C floor.
+
+<!-- GENERATED:START weapons:Verso:Gaulteram -->
+- **Name:** Gaulteram (12)
+- **Power:** *[unknown]*
+- **Element:** Earth
+- **Scaling:** Agility A, Luck B
+- **Effects:**
+    - Level 4: Lose only 1 Perfection on hit instead of full rank demotion.
+<!-- GENERATED:END -->
+- **Notes:** Act 2 weapon. Replaced by Chevalam.
+
+<!-- GENERATED:START weapons:Verso:Chevalam -->
+- **Name:** Chevalam (33)
+- **Power:** 5173
+- **Element:** Physical
+- **Scaling:** Agility S, Luck A
+- **Effects:**
+    - Level 4: Start battle at Rank S, but can't be healed or gain Shields.
+    - Level 10: 20% increased damage for each consecutive no-damage turn, stacks up to 5×.
+    - Level 20: Apply Rush on Rank S.
+<!-- GENERATED:END -->
+- **Notes:** Previous endgame weapon, replaced by Simoso at Chat 24. Cheater turns stack the L10 bonus automatically.
 
 ---
 

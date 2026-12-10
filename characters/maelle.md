@@ -110,6 +110,19 @@ Stendhal applies Defenceless to Maelle, but in the standard Last Chance rotation
 ### Alternatives
 - **Licorum** — Physical. L4: "Each successive Skill hit deals 10% more damage" — stacks multiplicatively with Frenzy Pictos (×1.21 compound per hit, confirmed Chat 31 vs Gargant using Gustave's Homage). Strong candidate to replace Lithum for multi-hit builds once Frenzy is available. Verify scaling attributes and respec requirements before switching.
 
+### Previous
+<!-- GENERATED:START weapons:Maelle:Medalum -->
+- **Name:** Medalum (33)
+- **Power:** *[unknown]*
+- **Element:** Physical
+- **Scaling:** Defence S, Agility A
+- **Effects:**
+    - Level 4: Start in Virtuose Stance.
+    - Level 10: In Virtuose Stance, every Burn applied is doubled.
+    - Level 20: In Virtuose Stance, Burn deals double damage.
+<!-- GENERATED:END -->
+- **Notes:** Early and mid-game weapon. Replaced by Lithum (respec from Defence+Agility to Luck+Agility).
+
 ---
 
 ## Pictos

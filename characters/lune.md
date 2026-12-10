@@ -65,17 +65,17 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 
 ### Current
 
-<!-- GENERATED:START weapons:Lune:Kralim -->
-- **Name:** Kralim (33)
-- **Power:** 9054
-- **Element:** Lightning
-- **Scaling:** Agility S, Vitality A
+<!-- GENERATED:START weapons:Lune:Cleim -->
+- **Name:** Cleim (33)
+- **Power:** *[unknown]*
+- **Element:** Light
+- **Scaling:** Agility A, Luck S
 - **Effects:**
-    - Level 4: Casting a Skill increases Skill damage of all other elements by +20%. Resets when casting a previously used element.
-    - Level 10: On turn start, if no Stains, 2 random Stains generated.
-    - Level 20: +1 AP when Stains are consumed.
+    - Level 4: Damage can't be reduced, blocked, or absorbed by Elemental Affinities.
+    - Level 10: An ethereal Sword deals Light damage on any damage dealt with Skills.
+    - Level 20: Starting a turn with 1 Earth, 1 Fire, 1 Ice, and 1 Lightning Stain doubles damage dealt this turn.
 <!-- GENERATED:END -->
-- **Notes:** Required for Elemental Genesis build. Note: If both generated stains are the same element, the duplicate cannot contribute to Elemental Genesis (which requires one of each element) — though it can still be used for other purposes such as Mayhem damage. A Light wildcard stain from a skill mitigates the Genesis-specific gap.
+- **Notes:** Obtained after defeating Clea Unleashed (post-game). Lune's best weapon.
 
 ### Alternatives
 <!-- GENERATED:START weapons:Lune:Choralim -->
@@ -102,6 +102,18 @@ Lune's central system is **stain generation and consumption**. Skills generate s
     - Level 20: Base attack generates 2 random stains.
 <!-- GENERATED:END -->
 - **Notes:** Stain generation weapon, used with Mayhem. Replaced by Kralim for Genesis build.
+
+<!-- GENERATED:START weapons:Lune:Kralim -->
+- **Name:** Kralim (33)
+- **Power:** 9054
+- **Element:** Lightning
+- **Scaling:** Agility S, Vitality A
+- **Effects:**
+    - Level 4: Casting a Skill increases Skill damage of all other elements by +20%. Resets when casting a previously used element.
+    - Level 10: On turn start, if no Stains, 2 random Stains generated.
+    - Level 20: +1 AP when Stains are consumed.
+<!-- GENERATED:END -->
+- **Notes:** Replaced by Cleim post-game. Required for Elemental Genesis build. Note: If both generated stains are the same element, the duplicate cannot contribute to Elemental Genesis (which requires one of each element) — though it can still be used for other purposes such as Mayhem damage. A Light wildcard stain from a skill mitigates the Genesis-specific gap.
 
 ### Rejected
 - **Colim:** Tested Act 2. 14% attack loss; identical AP economy; no free-aim stain generation. Rejected.
