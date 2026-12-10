@@ -62,7 +62,7 @@ Changelist format:
 
     APPEND: chats/chat-index.md
     CONTENT:
-    | Chat 23 | [Formatted](chat23/chat23-index.md) / [Raw](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chat23/chat23-index.md) | [chat23.md](chat23/chat23.md) | Summary text here |
+    | Chat 23 | [Formatted](chat23/chat23-index.md) / [Raw](https://raw.githubusercontent.com/mattachu/expedition33/main/chats/chat23/chat23-index.md) | [chat23.md](chat23/chat23.md) | Summary text here |
 
     APPEND: reference/historical-errors.md
     CONTENT:
@@ -2531,7 +2531,7 @@ import re
 import sys
 from pathlib import Path
 
-REPO = "mattachu/claude-expedition33"
+REPO = "mattachu/expedition33"
 HASH = sys.argv[1][:8]
 BASE = f"https://raw.githubusercontent.com/{REPO}/{HASH}"
 
@@ -3275,7 +3275,7 @@ def run_chunk_mode(args):
         elif remote_url.endswith('.git'):
             remote_url = remote_url[:-4]
     except Exception:
-        remote_url = 'https://github.com/mattachu/claude-expedition33'
+        remote_url = 'https://github.com/mattachu/expedition33'
         print(f'WARNING: Could not infer repo URL, using default: {remote_url}')
 
     # Load inputs
