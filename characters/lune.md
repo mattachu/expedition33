@@ -1,7 +1,5 @@
 # Lune — Clair Obscur: Expedition 33
 
-*Last updated: 2026-04-10*
-
 ---
 
 ## Role
@@ -65,7 +63,7 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 
 ## Weapons
 
-### Current (Endgame)
+### Current
 
 <!-- GENERATED:START weapons:Lune:Kralim -->
 - **Name:** Kralim (33)
@@ -79,6 +77,19 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 <!-- GENERATED:END -->
 - **Notes:** Required for Elemental Genesis build. Note: If both generated stains are the same element, the duplicate cannot contribute to Elemental Genesis (which requires one of each element) — though it can still be used for other purposes such as Mayhem damage. A Light wildcard stain from a skill mitigates the Genesis-specific gap.
 
+### Alternatives
+<!-- GENERATED:START weapons:Lune:Choralim -->
+- **Name:** Choralim (20)
+- **Power:** *[unknown]*
+- **Element:** Fire
+- **Scaling:** Defence A, Agility B
+- **Effects:**
+    - Level 4: 100% Critical Chance when 4 Stains are simultaneously active.
+    - Level 10: 20% increased damage for each consecutive turn without taking damage. Can stack up to 5 times.
+    - Level 20: Critical hits apply Burn.
+<!-- GENERATED:END -->
+- **Notes:** Circular dependency as primary weapon; may serve as crit-maintenance layer once base 100% crit established. Role in endgame build needs clarification.
+
 ### Previous
 <!-- GENERATED:START weapons:Lune:Trebuchim -->
 - **Name:** Trebuchim (25)
@@ -91,19 +102,6 @@ Lune's central system is **stain generation and consumption**. Skills generate s
     - Level 20: Base attack generates 2 random stains.
 <!-- GENERATED:END -->
 - **Notes:** Stain generation weapon, used with Mayhem. Replaced by Kralim for Genesis build.
-
-### Future Options
-<!-- GENERATED:START weapons:Lune:Choralim -->
-- **Name:** Choralim (20)
-- **Power:** *[unknown]*
-- **Element:** Fire
-- **Scaling:** Defence A, Agility B
-- **Effects:**
-    - Level 4: 100% Critical Chance when 4 Stains are simultaneously active.
-    - Level 10: 20% increased damage for each consecutive turn without taking damage. Can stack up to 5 times.
-    - Level 20: Critical hits apply Burn.
-<!-- GENERATED:END -->
-- **Notes:** Circular dependency as primary weapon; may serve as crit-maintenance layer once base 100% crit established. Role in endgame build needs clarification.
 
 ### Rejected
 - **Colim:** Tested Act 2. 14% attack loss; identical AP economy; no free-aim stain generation. Rejected.

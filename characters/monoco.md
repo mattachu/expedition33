@@ -1,7 +1,5 @@
 # Monoco — Clair Obscur: Expedition 33
 
-*Last updated: 2026-04-10*
-
 ---
 
 ## Role
@@ -82,7 +80,7 @@ Since a post-launch patch, all skills are obtainable post-game. The Endless Towe
 
 ## Weapons
 
-### Current (Endgame)
+### Current
 <!-- GENERATED:START weapons:Monoco:Joyaro -->
 - **Name:** Joyaro (33)
 - **Power:** 9750

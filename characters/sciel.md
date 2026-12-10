@@ -1,7 +1,5 @@
 # Sciel — Clair Obscur: Expedition 33
 
-*Last updated: 2026-04-10*
-
 ---
 
 ## Role
@@ -64,7 +62,7 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 
 ## Weapons
 
-### Current (Endgame)
+### Current
 <!-- GENERATED:START weapons:Sciel:Litheson -->
 - **Name:** Litheson (33)
 - **Power:** 4226
@@ -77,7 +75,7 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 <!-- GENERATED:END -->
 - **Notes:** Confirmed endgame weapon. Litheson's phase effects have a large impact on turn order — fights without Sciel noticeably harder.
 
-### Future Options
+### Alternatives
 - **Charnon:** From Renoir's Drafts merchant post-game (89,884 Chromas). Scaling: B Defence, C Luck. Level 10: 100% crit in Twilight. Level 20: critical hits apply 1 Foretell. Post-game alternative — assess when relevant.
 - **Chation:** Level 4: Sun skills apply 10 Foretell instantly but Sciel takes double damage. Level 10: basic attack gives Moon charge + converts Foretell to Burn. Level 20: +100% Burn damage in Twilight. Deferred — double damage risk.
 
@@ -89,8 +87,6 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 ---
 
 ## Pictos
-
-### Current (permanent loadout)
 
 <!-- GENERATED:START characters:Sciel:Pictos -->
 | Slot | Pictos          | Level | Stat Bonus            | Effect                                   |

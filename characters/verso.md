@@ -1,7 +1,5 @@
 # Verso — Clair Obscur: Expedition 33
 
-*Last updated: 2026-04-10*
-
 ---
 
 ## Role
@@ -83,7 +81,7 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 
 ## Weapons
 
-### Current (Endgame)
+### Current
 <!-- GENERATED:START weapons:Verso:Simoso -->
 - **Name:** Simoso (33)
 - **Power:** 9480
@@ -101,7 +99,7 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
     - Alternating Critical has no synergy at 100% crit (all hits including Simoso copies benefit from guaranteed crits).
     - Base Shield now functional (was blocked by Chevalam L4).
 
-### Future (post-game)
+### Alternatives
 - **Dreameso** — Agility + Luck scaling; Rank gain on Counterattack; deferred until parry/counterattack rate improves.
 - **Seeram** — Vitality + Agility. Can't reach Rank S. S-tier ONLY for End Bringer stunlock build. Purchased from Unfinished Cruler, Coastal Cave.
 

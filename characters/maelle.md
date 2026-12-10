@@ -1,7 +1,5 @@
 # Maelle — Clair Obscur: Expedition 33
 
-*Last updated: 2026-04-10*
-
 ---
 
 ## Role
@@ -94,7 +92,7 @@ Stendhal applies Defenceless to Maelle, but in the standard Last Chance rotation
 
 ## Weapons
 
-### Current (Endgame)
+### Current
 <!-- GENERATED:START weapons:Maelle:Lithum -->
 - **Name:** Lithum (33)
 - **Power:** 9302
@@ -109,14 +107,12 @@ Stendhal applies Defenceless to Maelle, but in the standard Last Chance rotation
 - **Core rotation:** Any skill switching to Defensive stance → parry/counterattack → Counterattack triggers Virtuose entry (L10) → attack in Virtuose → Shell applied on leaving Virtuose (L20) → repeat. Phantom Strike is a useful Defensive-entry option as it also contributes +35% Gradient Charge per use.
 - **L4 Mark synergy:** Hitting a Marked enemy in Virtuose does not consume the Mark. This enables repeated Percée use in Virtuose on a Marked enemy (each cast benefits from reduced 2 AP cost, increased damage, and Rewarding Mark AP return) without losing the Mark. Burning Canvas can similarly be used in Virtuose on a Marked enemy for repeated burn-scaling damage without consuming the Mark. Both synergies make these skills substantially stronger with Lithum than with Medalum.
 
-### Future candidates
+### Alternatives
 - **Licorum** — Physical. L4: "Each successive Skill hit deals 10% more damage" — stacks multiplicatively with Frenzy Pictos (×1.21 compound per hit, confirmed Chat 31 vs Gargant using Gustave's Homage). Strong candidate to replace Lithum for multi-hit builds once Frenzy is available. Verify scaling attributes and respec requirements before switching.
 
 ---
 
 ## Pictos
-
-### Current (party loadout)
 
 <!-- GENERATED:START characters:Maelle:Pictos -->
 | Slot | Pictos           | Level | Stat Bonus            | Effect                                                           |
