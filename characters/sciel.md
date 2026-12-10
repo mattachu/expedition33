@@ -5,9 +5,9 @@
 ## Role
 
 - **Primary role:** Pure support
-- **Party position:** Active in Act 3 levelling team (Verso / Monoco / Sciel) and planned endgame team (Maelle / Sciel / Verso)
+- **Party position:** Endgame main team (Maelle / Sciel / Verso)
 - **Synergies:**
-    + Fortune's Fury double's an ally's damage
+    + Fortune's Fury doubles an ally's damage
     + Intervention gives any ally an immediate extra turn + 4 AP
     + Use Fortune's Fury + Intervention on Verso after he winds up Steeled Strike
     + Plentiful Harvest converts Foretell stacks to AP
@@ -17,13 +17,13 @@
 
 ## Mechanics
 
-Sciel's central system is **Foretell** — a stacking buff/debuff applied to allies or enemies via her skills. Foretell stacks are the resource Plentiful Harvest converts to AP (1 AP per stack consumed). Focused Foretell applies stacks; Plentiful Harvest cashes them in.
+Sciel's central system is **Foretell**. Some of her skills apply Foretell to enemies (max 10 per enemy); these generate **Sun charges**. Other skills consume the applied Foretell to amplify their effects; these generate **Moon charges**. Plentiful Harvest cashes Foretell in for AP (1 AP per stack consumed). Final Path applies 10 Foretell in a single hit.
 
-Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun charge buffs allies (exact buff unconfirmed); gaining a Moon charge debuffs enemies (exact debuff unconfirmed). Litheson Level 20 triggers +3 AP per turn whenever any buff or debuff is applied — making almost every Sciel action generate AP for the party.
+**Twilight:** when Sciel has both Sun and Moon charges, she consumes all of them to enter Twilight, which lasts 2 turns. In Twilight, damage increases with the number of charges consumed, Foretell applied with skills is doubled, and the Foretell cap per enemy rises to 20. Fortune's Fury (Sun) followed by Intervention (Moon) is enough to enter it.
 
-**Twilight state** (from skills Final Path and Twilight Dance): secondary DPS mode. Used when support actions are not needed on a turn. Chation weapon would extend Twilight further but is currently deferred (double damage risk).
+**Litheson's phase effects:** during the Moon phase all allies have Greater Rush; during the Sun phase all enemies have Greater Slow; in Twilight, both. Its Level 20 effect gives Sciel +3 AP on applying a buff or debuff, once per turn.
 
-**Turn order priority:** Sciel needs high speed to provide support to allies. Ideally goes first or second.
+**Turn order:** Sciel acts last on purpose. After Verso and Maelle have acted, use Intervention on whichever of them should act next.
 
 ---
 
@@ -56,8 +56,6 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 | Crit    | 41%  | 106%     |
 <!-- GENERATED:END -->
 
-*Critical Burn Pictos replaced Base Shield — restored intended turn order (Sciel faster than Maelle).*
-
 ---
 
 ## Weapons
@@ -76,13 +74,15 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 - **Notes:** Confirmed endgame weapon. Litheson's phase effects have a large impact on turn order — fights without Sciel noticeably harder.
 
 ### Alternatives
-- **Charnon:** From Renoir's Drafts merchant post-game (89,884 Chromas). Scaling: B Defence, C Luck. Level 10: 100% crit in Twilight. Level 20: critical hits apply 1 Foretell. Post-game alternative — assess when relevant.
-- **Chation:** Level 4: Sun skills apply 10 Foretell instantly but Sciel takes double damage. Level 10: basic attack gives Moon charge + converts Foretell to Burn. Level 20: +100% Burn damage in Twilight. Deferred — double damage risk.
+- **Charnon:** Defence B / Luck A. The best weapon for a DPS Sciel. Purchased (Renoir's Drafts merchant, 89,884 Chroma).
+- **Chation:** The best weapon for a Burn-focused Sciel. L4: Sun skills always apply 10 Foretell, but Sciel takes double damage.
 
 ### Rejected
 - **Ramasson:** Passive heal does NOT trigger on-heal Lumina effects. Renders main synergy inert.
-- **Tisseron:** Level 20 extra turn on Twilight entry bugged with Cheater Pictos.
+- **Tisseron:** Level 20 extra turn on Twilight entry bugged with Cheater.
 - **Rangeson:** Lower power; scaling diverges from endgame.
+
+*Other weapons are listed in `data/weapons.json`. Litheson's value is its phase effects, not its power.*
 
 ---
 
@@ -168,8 +168,6 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 | Teamwork            | 5  | 10% increased damage while all allies are alive.                                                                                                                                                 |
 <!-- GENERATED:END -->
 
-*Burn Affinity Lumina removed — Burn Affinity Pictos replaced by Quick Break, effect no longer free.*
-
 ---
 
 ## Skills
@@ -203,8 +201,6 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 | Spectral Sweep    | 7  | Sun    | ❌        | Medium single-target damage, 2 to 6 hits, uses weapon's element. Applies 1 Foretell per hit; critical hits apply 1 more.     |
 <!-- GENERATED:END -->
 
-*Target loadout once Grim Harvest confirmed available: Fortune's Fury, Intervention, Plentiful Harvest, Final Path, Twilight Dance, Grim Harvest.*
-
 ---
 
 ## Gradient Skills
@@ -221,44 +217,38 @@ Her **Sun/Moon charge** system (from Litheson) layers on top: gaining a Sun char
 
 ## Build Options
 
-| Build Name         | Role         | Key Skills                                                                                    | Key Lumina                              | Status   | Notes                                                |
-|--------------------|--------------|-----------------------------------------------------------------------------------------------|-----------------------------------------|----------|------------------------------------------------------|
-| Pure Support       | Support      | Fortune's Fury, Intervention, Plentiful Harvest, Focused Foretell, Twilight Dance, Final Path | Core suite + Energising Heal/Parry/Heal | Current  | Litheson Level 20 essential for AP generation        |
-| Chation DPS-hybrid | Support/DPS  | Twilight-focused skills                                                                       | TBD                                     | Deferred | Double damage risk; revisit when parry rate improves |
+| Build Name         | Role         | Key Skills                                                                          | Key Lumina                                                                 | Status                       | Notes                                                        |
+|--------------------|--------------|-------------------------------------------------------------------------------------|----------------------------------------------------------------------------|------------------------------|--------------------------------------------------------------|
+| Pure Support       | Support      | Fortune's Fury, Intervention, Plentiful Harvest, Final Path, All Set, Delaying Slash | Core suite + Gradient Break, Charging Alteration; on-heal Lumina need a healing skill such as Grim Harvest | Current | Litheson Level 20 essential for AP generation. Sciel acts last. |
+| Chation DPS-hybrid | Support/DPS  | Twilight-focused skills                                                             | TBD                                                                        | Alternative                  | Chation weapon (see Weapons › Alternatives)                  |
+| Simon fight        | Support      | Standard loadout                                                                    | Base Shield out; Anti-Stun, Auto Shell in                                  | Alternative (Simon, Chat 24) | As planned before the fight. See subsection.                 |
 
 ### Simon fight
 
+*Alternative build for Simon, as planned before the fight. In Plan F, which beat Simon (Chat 24), Sciel set up Twilight for speed advantage — see Verso's Stunlock build.*
+
 **Lumina changes (from standard loadout):**
 - Remove: Base Shield (20LP) — not effective given Simon's damage output
-- Add (Simon-specific, revert after): Anti-Stun (5LP) — immune to Stun, important vs Simon; Auto Shell (10LP) — Shell for 3 turns on battle start, defensive boost; First Strike Lumina — revert after fight
+- Add: Anti-Stun (5LP) — immune to Stun, important vs Simon; Auto Shell (10LP) — Shell for 3 turns on battle start, defensive boost; First Strike Lumina
 
 **Skills:** Standard loadout (Fortune's Fury, Intervention, Plentiful Harvest, Final Path, All Set, Delaying Slash). Key role: apply Fortune's Fury + Intervention to support Verso in Phases 1–2; enter Twilight via Fortune's Fury (Sun) + Intervention (Moon) — no Energising Start II needed. Delaying Slash not confirmed to work on Simon — may be wasted slot.
 
 **Phase 3 role:** Sciel joins Phase 3 fresh (no state). Applies Foretell to support Maelle's Gommage burst if sequence allows.
-
-**Revert after Simon:** Remove Anti-Stun (5LP), Auto Shell (10LP), First Strike Lumina; restore Base Shield (20LP).
-
-### Charnon DPS build
-
-Charnon is best suited to a DPS build, not support.
 
 ---
 
 ## Key Decisions
 
 - **Litheson confirmed endgame weapon:** Multiple community sources. "God tier" and "changes how you play her" quotes both refer to Litheson (previously misattributed to Charnon — see Errors to Avoid).
-- **Ramasson rejected:** Passive heal does not trigger Energising Heal or Accelerating Heal. Confirmed from wiki. Renders the weapon's main support synergy inert.
-- **Agility 99 over Luck 89 allocation:** Speed guarantee (1812, goes first) valued over marginal Attack gain from higher Luck. Chosen after Pictos changed from Recovery to Base Shield + Survivor.
-- **Burning Break over Burn Affinity:** Burning Break gives +1541 Health and +24% Crit vs Burn Affinity's +439 Speed and +12% Crit. Speed is already sufficient at 1812 — health and crit more valuable.
 
 ---
 
 ## Errors to Avoid
 
 - **Ramasson + Energising Heal synergy:** Claimed passive party heal triggers Energising Heal. Correct: weapon passive heals cannot trigger on-heal Lumina effects.
-- **Charnon scaling:** Said Defence + Agility. Correct: B Defence, C Luck.
+- **Charnon scaling:** Said Defence + Agility. Correct: Defence B, Luck A.
 - **Charnon/Litheson quote conflation:** "God tier" and "changes how you play her" quotes refer to Litheson, not Charnon.
-- **Luck vs Agility scaling assumption:** Litheson scales Luck A, Agility B — Luck gives more weapon attack per point.
+- **Luck vs Agility scaling assumption:** Litheson scales Luck S, Agility A at L33 — Luck gives more weapon attack per point.
 - **Tisseron Level 20 + Cheater:** Bugged combination. Do not recommend.
 - **Gradient Break effect:** Not "extra turn on Break." Correct: +50% Gradient Charge on Breaking a target.
 - **Quick Break with Cheater:** The extra turn from Quick Break never fires when Cheater is equipped — maximum two consecutive turns; bonus turns cannot trigger further bonus turns. Quick Break is a pure stat stick for any Cheater user.

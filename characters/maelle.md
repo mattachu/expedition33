@@ -5,12 +5,11 @@
 ## Role
 
 - **Primary role:** Main DPS
-- **Party position:** Endgame main team (Maelle / Sciel / Verso); reserve during Act 3 levelling
+- **Party position:** Endgame main team (Maelle / Sciel / Verso)
 - **Synergies:**
     + Sciel's Fortune's Fury doubles Maelle's damage
-    + Verso's Marking Shot + Maelle's Rewarding Mark Lumina generate AP return
-    + Burn from Lune or Verso (Corpeso) enables Swift Stride entry and Breaking Burn multiplier
-    + Burning Canvas damage scales with burn stacks on target — synergises with Corpeso's base attack applying 2 burn per Rank
+    + Burn-stacking alternative: burn from Lune or Verso (Corpeso) enables Swift Stride entry and Breaking Burn multiplier
+    + Burn-stacking alternative: Burning Canvas damage scales with burn stacks on target — synergises with Corpeso's base attack applying 2 burn per Rank
 
 ---
 
@@ -39,17 +38,19 @@ Stendhal is the Virtuose nuke — 8 AP, extreme single-hit Void damage, switches
 
 ### Key Synergies
 
-**Last Chance + Cheater + Clea's Life loop:**
+**Last Chance low-health rotation (At Death's Door build):**
 
-Last Chance (1 AP) reduces HP to 1, refills all AP, and switches to Virtuose. Cheater fires an immediate extra turn. Clea's Life triggers at the start of that extra turn (condition: no damage taken since last turn — met because Cheater bonus turn is immediate), restoring 100% HP.
+Last Chance (1 AP) reduces HP to 1, refills all AP, and switches to Virtuose. Cheater fires an immediate extra turn. At 1 HP, At Death's Door (×1.5 below 10% HP), Inverted Affinity (×1.5) and Confident Fighter (×1.3) all apply; Inverted Affinity and Confident Fighter also block healing, so she stays at 1 HP.
 
-Net effect: full AP reset + Virtuose stance + full HP in a single 1 AP move. Full Strength Lumina (25% damage at full Health) is also active on the Cheater turn after HP is restored.
+Use Last Chance as a deliberate rotation tool rather than an emergency skill: when AP is low and you want to re-enter Virtuose with full resources.
 
-Use Last Chance as a deliberate rotation tool rather than an emergency skill. Practical usage: when AP is low and you want to re-enter Virtuose with full resources.
+**Alternative — Clea's Life + Full Strength loop (full-health build):**
+
+Same Last Chance + Cheater opening, but Clea's Life triggers at the start of the Cheater turn (condition: no damage taken since last turn — met because the Cheater bonus turn is immediate), restoring 100% HP. Full Strength (25% damage at full Health) is then active on that turn. Net effect: full AP reset + Virtuose stance + full HP in a single 1 AP move. Neither Lumina is in the recorded build, and the healing-block Lumina above must be removed for it to work.
 
 **Lithum Shell-Powerful loop (Chat 32):**
 
-On leaving Virtuose Stance, Lithum applies Shell. Powerful On Shell converts that Shell to Powerful. Greater Powerful then amplifies it by +15%, giving a total ~40% Powerful damage bonus. Rush On Powerful then triggers Rush from that Powerful application. Greater Rush amplifies the Speed bonus by +25% and Longer Rush extends its duration by 2 turns. Maelle therefore gains Shell, Powerful and Rush automatically on every exit from Virtuose. Note: These Lumina are all Lithum-dependent — remove them if swapping weapons.
+On leaving Virtuose Stance, Lithum applies Shell. Powerful On Shell converts that Shell to Powerful. Greater Powerful then amplifies it by +15%, giving a total ~40% Powerful damage bonus. Rush On Powerful then triggers Rush from that Powerful application. Greater Rush amplifies the Speed bonus by +25% and Longer Rush extends its duration by 2 turns. Maelle therefore gains Shell, Powerful and Rush automatically on every exit from Virtuose. Note: These Lumina depend on a Shell source — Lithum's L20 in this build. On another weapon they need some other Shell source.
 
 **Lithum Shell overrides Defenceless (Chat 32):**
 
@@ -103,12 +104,14 @@ Stendhal applies Defenceless to Maelle, but in the standard Last Chance rotation
     - Level 10: Switch to Virtuose Stance on Counterattack.
     - Level 20: Gain Shell when switching out of Virtuose Stance.
 <!-- GENERATED:END -->
-- **Notes:** Nearly doubled in power from level 32 to 33 (from 4651 to 9254). Respec required from Medalum (Defence+Agility) to Lithum (Luck+Agility). Shell from L20 synergises with Longer Shell and Powerful On Shell Lumina.
+- **Notes:** Nearly doubled in power from level 32 to 33. Respec required from Medalum (Defence+Agility) to Lithum (Luck+Agility). Shell from L20 synergises with Longer Shell and Powerful On Shell Lumina.
 - **Core rotation:** Any skill switching to Defensive stance → parry/counterattack → Counterattack triggers Virtuose entry (L10) → attack in Virtuose → Shell applied on leaving Virtuose (L20) → repeat. Phantom Strike is a useful Defensive-entry option as it also contributes +35% Gradient Charge per use.
-- **L4 Mark synergy:** Hitting a Marked enemy in Virtuose does not consume the Mark. This enables repeated Percée use in Virtuose on a Marked enemy (each cast benefits from reduced 2 AP cost, increased damage, and Rewarding Mark AP return) without losing the Mark. Burning Canvas can similarly be used in Virtuose on a Marked enemy for repeated burn-scaling damage without consuming the Mark. Both synergies make these skills substantially stronger with Lithum than with Medalum.
+- **L4 Mark synergy:** Hitting a Marked enemy in Virtuose does not consume the Mark. This enables repeated Percée use in Virtuose on a Marked enemy (each cast benefits from the reduced 2 AP cost and increased damage) without losing the Mark. Burning Canvas can similarly be used in Virtuose on a Marked enemy for repeated burn-scaling damage without consuming the Mark. Both synergies make these skills substantially stronger with Lithum than with Medalum.
 
 ### Alternatives
-- **Licorum** — Physical. L4: "Each successive Skill hit deals 10% more damage" — stacks multiplicatively with Frenzy Pictos (×1.21 compound per hit, confirmed Chat 31 vs Gargant using Gustave's Homage). Strong candidate to replace Lithum for multi-hit builds once Frenzy is available. Verify scaling attributes and respec requirements before switching.
+- **Glaisum** — Defence A / Agility B, so it needs a respec from Lithum's Luck/Agility. Higher base power. More defensive and supportive (ally heals, self-cleanse) than Lithum's offensive effects (Mark persistence, Virtuose on Counterattack). A valid, very different way to play Maelle.
+- **Licorum** — Physical, Agility B / Luck A: same attributes as Lithum, so no respec. L4: "Each successive Skill hit deals 10% more damage" — stacks multiplicatively with the Frenzy Lumina (×1.21 compound per hit, confirmed Chat 31 vs Gargant using Gustave's Homage). For a multi-hit build (Gustave's Homage, Sword Ballet); doesn't help single-hit Stendhal or Gommage.
+- **Stalum** — Defence A / Luck B, so it needs a respec. Core weapon for the burn-stacking build (see Build Options).
 
 ### Previous
 <!-- GENERATED:START weapons:Maelle:Medalum -->
@@ -122,6 +125,8 @@ Stendhal applies Defenceless to Maelle, but in the standard Last Chance rotation
     - Level 20: In Virtuose Stance, Burn deals double damage.
 <!-- GENERATED:END -->
 - **Notes:** Early and mid-game weapon. Replaced by Lithum (respec from Defence+Agility to Luck+Agility).
+
+*Other weapons are listed in `data/weapons.json`.*
 
 ---
 
@@ -293,11 +298,15 @@ Stendhal applies Defenceless to Maelle, but in the standard Last Chance rotation
 
 ## Build Options
 
-| Build         | Role      | Key Skills                                                                         | Key Lumina                       | Status                                                                                   | Notes                                                                 |
-|---------------|-----------|------------------------------------------------------------------------------------|----------------------------------|------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| Standard DPS  | Main DPS  | Gustave's Homage, Sword Ballet, Fleuret Fury, Percée, Phantom Strike, Stendhal.    | Full 158 LP loadout (149 used)  | Current                                                                                   | Cheater via Lumina (40 LP)                                            |
-| Solo          | Solo DPS  | Stendhal, Phantom Strike, Last Chance, Gustave's Homage, Fleuret Fury, Mezzo Forte | Swap Cheater to Pictos; add Last Stand suite + Recovery + Energising Attack I; remove Teamwork/Breaking Counter/Dead Energy | Previous / Shelved | Borrow Cheater Pictos + Second Chance from Verso |
-| Burn-stacking | Burn DPS  | Burning Canvas as primary; Stalum weapon; Swift Stride for Virtuose entry          | Investigate separately           | Future                                                                                   | Synergises with Corpeso (Verso), Kralim (Lune)                        |
+| Build                  | Role      | Key Skills                                                                         | Key Lumina                                                     | Status                       | Notes                                                                                              |
+|------------------------|-----------|------------------------------------------------------------------------------------|----------------------------------------------------------------|------------------------------|----------------------------------------------------------------------------------------------------|
+| At Death's Door        | Main DPS  | Phantom Strike, Fleuret Fury, Stendhal, Burning Canvas, Last Chance, Pyrolyse      | At Death's Door, Confident Fighter, Inverted Affinity; Lithum suite | Current                  | Last Chance to 1 HP, then low-health multipliers. The Shell → Powerful → Rush chain needs Lithum (or another Shell source). |
+| Full-health            | Main DPS  | As At Death's Door                                                                 | Clea's Life, Full Strength                                     | Alternative                  | Clea's Life restores full HP on the Cheater turn after Last Chance. See Key Synergies.             |
+| Standard DPS           | Main DPS  | Gustave's Homage, Sword Ballet, Fleuret Fury, Percée, Phantom Strike, Stendhal     | —                                                              | Previous                     | Cheater via Lumina                                                                                 |
+| Solo (The Reacher)     | Solo DPS  | Stendhal, Phantom Strike, Last Chance, Gustave's Homage, Fleuret Fury, Mezzo Forte | Swap Cheater to Pictos; add Last Stand suite + Recovery + Energising Attack I; remove Teamwork/Breaking Counter/Dead Energy | Alternative (The Reacher) | Borrow Cheater Pictos + Second Chance from Verso                                     |
+| Simon fight            | Reserve   | Standard loadout                                                                   | Base Shield out, First Strike in                               | Alternative (Simon, Chat 24) | As planned before the fight. See subsection.                                                       |
+| Burn-stacking          | Burn DPS  | Burning Canvas as primary; Stalum weapon; Swift Stride for Virtuose entry          | Not worked out                                                 | Alternative                  | Synergises with burn from Corpeso (Verso) or Lune. Stalum needs a Defence respec.                  |
+| Solo At Death's Door   | Solo DPS  | Phantom Strike, Fleuret Fury, Stendhal, Burning Canvas, Last Chance, Pyrolyse      | At Death's Door, Inverted Affinity, Confident Fighter + solo suite | Alternative (solo battles) | Monoco as self-destructing support. See subsection.                                           |
 
 ### Solo build (The Reacher)
 
@@ -312,19 +321,19 @@ Stendhal applies Defenceless to Maelle, but in the standard Last Chance rotation
 
 **Gradient Break over Burning Break:** Chosen for speed advantage (1821 vs 1397) to handle Alicia's Rush phase at 25% HP. Second Chance covers survivability.
 
-**Revert:** Return Cheater and Second Chance Pictos to Verso. Remove Last Stand suite + Recovery + Energising Attack I. Restore Teamwork, Breaking Counter, Dead Energy I+II. ✅ Completed.
+**Revert:** Return Cheater and Second Chance Pictos to Verso. Remove Last Stand suite + Recovery + Energising Attack I. Restore Teamwork, Breaking Counter, Dead Energy I+II.
 
 ### Simon fight
 
+*Alternative build for Simon, as planned before the fight. Simon was beaten with Plan F (Chat 24) — see Verso's Stunlock build.*
+
 **Lumina changes (from standard loadout):**
 - Remove: Base Shield (20LP) — not effective given Simon's damage output; frees LP for other options
-- Add: First Strike Lumina — for Simon fight only; revert after
+- Add: First Strike Lumina
 
 **Skills:** Standard loadout. Maelle enters as reserve (Team 2: Maelle + Sciel) with Last Chance providing full AP reset on cold entry into Phase 3. Key role: apply Defenceless (via Offensive Switch) then use Last Chance → Gommage burst sequence. Maelle must act before Sciel in Phase 3 for Defenceless to be active during Gommage.
 
 **Gradient skill priority:** Gommage (3GP) is the primary Phase 3 burst. Requires 3GP banked before Phase 3 starts — GP carries over from Phase 2.
-
-**Revert after Simon:** Remove First Strike Lumina; restore Base Shield (20LP).
 
 ### Burn-stacking
 
@@ -334,11 +343,11 @@ Burning Canvas (5 AP, switches to Offensive, high Void damage + 1 burn per hit) 
 
 High-damage solo build using Monoco as a self-destructing support. Monoco's Auto Death fires at battle start (before any turns), applying Death Bomb damage and a death suite of buffs. Maelle operates at 1HP to maximise her low-health damage multipliers.
 
-**Pictos:** Energising Turn (L31) / Energy Master (L30) / Cheater (L24)
+**Pictos (as recorded, Chat 32):** Energising Turn (L31) / Energy Master (L30) / Cheater (L24)
 
 **Skills:** Phantom Strike (7), Fleuret Fury (6), Stendhal (8), Burning Canvas (5), Last Chance (1), Pyrolyse (9)
 
-**LP:** 361/361
+**LP (as recorded, Chat 32):** 361/361
 
 **Key multipliers (all apply to Stendhal):**
 - At Death's Door (5LP) — ×1.5 below 10% HP
@@ -353,7 +362,7 @@ High-damage solo build using Monoco as a self-destructing support. Monoco's Auto
 - Last Stand Critical (3LP) — 100% crit chance while fighting alone
 - Powerful Shield (5LP) — ×1.1 per shield on self at time of hit (Monoco's Shielding Death provides 3 Shields)
 
-**Active Lumina (full list):** AP Discount (30), Accelerating Last Stand (3), At Death's Door (5), Augmented First Strike (5), Base Shield (20), Breaker (10), Breaking Burn (5), Breaking Counter (3), Breaking Death (5), Burn Affinity (10), Charging Critical (10), Cheater (40, Pictos), Confident Fighter (15), Critical Break (5), Dead Energy I (2), Dead Energy II (2), Dodger (1), Empowering Last Stand (3), Energising Shell (10), Energising Start I (5), Energising Turn (20, Pictos), Energy Master (40, Pictos), Exposing Break (5), First Offensive (5), First Strike (10), Glass Cannon (10), Gradient Fighter (5), Greater Defenceless (15), Greater Powerful (10), Greater Shell (10), Immaculate (10), Inverted Affinity (5), Last Stand Critical (3), Longer Powerful (10), Longer Shell (10), Painted Power (5), Powerful On Shell (10), Powerful Shield (5), Protecting Last Stand (3), Second Chance (40), Shortcut (5), Solo Fighter (1), Survivor (20), Warming Up (15)
+**Active Lumina (full list, as recorded, Chat 32):** AP Discount (30), Accelerating Last Stand (3), At Death's Door (5), Augmented First Strike (5), Base Shield (20), Breaker (10), Breaking Burn (5), Breaking Counter (3), Breaking Death (5), Burn Affinity (10), Charging Critical (10), Cheater (40, Pictos), Confident Fighter (15), Critical Break (5), Dead Energy I (2), Dead Energy II (2), Dodger (1), Empowering Last Stand (3), Energising Shell (10), Energising Start I (5), Energising Turn (20, Pictos), Energy Master (40, Pictos), Exposing Break (5), First Offensive (5), First Strike (10), Glass Cannon (10), Gradient Fighter (5), Greater Defenceless (15), Greater Powerful (10), Greater Shell (10), Immaculate (10), Inverted Affinity (5), Last Stand Critical (3), Longer Powerful (10), Longer Shell (10), Painted Power (5), Powerful On Shell (10), Powerful Shield (5), Protecting Last Stand (3), Second Chance (40), Shortcut (5), Solo Fighter (1), Survivor (20), Warming Up (15)
 
 **Survivability:** Monoco's death suite (Shielding Death: 3 shields, Protecting Death: Shell, Burning Death: burns for Burn Affinity, Energising Death: +4 AP) fires before Maelle acts. Base Shield retains 1 shield per turn. Protecting Last Stand and Lithum L20 provide Shell which reduces damage taken, but this doesn't help while on 1HP. Rely on shields, dodging and parrying, with high speed Pictos so Maelle can finish fights quickly, and Survivor and Second Chance provide safety nets.
 
@@ -363,15 +372,10 @@ High-damage solo build using Monoco as a self-destructing support. Monoco's Auto
 
 ## Key Decisions
 
-- **Lithum over all alternatives:** Strictly better than Medalum for parry-competent players. Same scaling = no respec. The Reacher must be completed before Renoir — choose "Truth" for Gustave resurrection path and Relationship Level 7.
-- **Lithum confirmed — Medalum obsolete for Stendhal builds (Chat 32):** Community research confirms Medalum's L20 double-damage was a bug, fixed in Patch 1.2.3 (now doubles only burn damage). For a single-hit Stendhal build without burn stacking, Medalum offers no meaningful advantage. Lithum advantages: Void element (no enemy resistances), Agility/Luck scaling matches Maelle's attribute spread, reliable Shell-Powerful loop. Do not upgrade Medalum unless switching to a burn-stacking build.
-- **Solo At Death's Door build (Chat 32):** High-risk high-reward variant using Monoco as self-destructing support (Auto Death at battle start). Maelle runs At Death's Door (×1.5 below 10% HP) + Inverted Affinity (×1.5, blocks healing) + Confident Fighter (×1.3) for approximately 2.3× damage advantage over Clea's Life build. LP 361/361. Peak recorded: 21m damage. See Solo At Death's Door build subsection.
-- **Glaisum as Lithum alternative:** Same scaling as Medalum/Lithum (Defence + Agility), no respec, higher base power. More defensive/supportive (ally heals, self-cleanse) vs Lithum's offensive (Mark persistence, Virtuose on Counterattack). Lithum preferred for standard DPS build; Glaisum worth considering if survivability becomes a priority.
-- **Stalum for burn-stacking:** Core weapon for the burn-stacking build path. Not current priority but available at level 23 when ready.
-- **Cheater via Lumina:** All three endgame team members use Cheater via Lumina (40 LP) rather than Pictos. For solo fights, swap Cheater to Pictos to free 40 LP.
+- **At Death's Door as the default build:** Low-health multipliers via Last Chance. At current levels and gear, the stacked multipliers kill everything except superbosses before it can act, so sitting at 1 HP rarely matters.
+- **Lithum over all alternatives (Chat 32):** Community research confirms Medalum's L20 double damage was a bug, fixed in Patch 1.2.3 (now doubles only burn damage). For a single-hit Stendhal build without burn stacking, Medalum offers no meaningful advantage. Lithum advantages: Void element (no enemy resistances), Agility/Luck scaling, reliable Shell-Powerful loop. Respec required from Medalum (Defence+Agility).
+- **Cheater via Lumina:** All three endgame team members use Cheater via Lumina rather than Pictos. For solo fights, swap Cheater to Pictos.
 - **Phantom Strike over Fencer's Flurry:** Phantom Strike replaced Fencer's Flurry. Better damage, adds Defensive stance utility and Gradient generation. AoE function preserved.
-- **Gradient Break over Burning Break for solo:** For The Reacher, Gradient Break chosen for speed advantage (1821 vs 1397) to handle Alicia's Rush phase at 25% HP. Second Chance covers survivability.
-- **Licorum for multi-hit builds only:** Licorum L4 and Frenzy Pictos stack multiplicatively (×1.21 per hit compound, confirmed Chat 31). Doesn't help for Stendhal or Gommage, so only really useful for a different playstyle.
 
 ---
 
@@ -382,7 +386,7 @@ High-damage solo build using Monoco as a self-destructing support. Monoco's Auto
 - **Last Stand Lumina triggers:** Said HP-threshold triggers (below 25%). Correct: solo-fighting bonuses only — irrelevant in party fights.
 - **Percée spam in Virtuose:** 2 AP cost only applies once per Virtuose window — Maelle leaves Virtuose after using it.
 - **Gustave's Homage stance:** Switches TO Virtuose; does not keep her in Virtuose indefinitely.
-- **LP overrun:** Previous calculation reached 118 LP against 112 LP budget. Always recount before finalising. Current budget is 158 LP.
+- **LP overrun:** Previous calculation reached 118 LP against 112 LP budget. Always recount before finalising.
 - **Drop Fencer's Flurry:** Claude recommended dropping it in Chat 1. Incorrect at the time — it was Maelle's best AoE. Now correctly replaced by Phantom Strike.
 - **Stendhal AP cost:** Said 4 AP. Correct: 8 AP.
 - **Stendhal one-shots Alicia:** Was true pre-patch. Nerfed 40% in Patch 1.2.3 — no longer assumed.

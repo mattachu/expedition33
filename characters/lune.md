@@ -7,10 +7,10 @@
 - **Primary role:** DPS + Healer (reserve team)
 - **Party position:** Reserve team with Monoco (fallback if main party wiped)
 - **Synergies:**
-    + Elemental Genesis requires one of each element stain (Fire, Earth, Lightning, Ice)
-    + Light stains act as wildcards for any missing element
-    + Any two of Wildfire/Terraquake/Thunderfall cover all four elements
-    + Kralim Level 10 generates 2 random stains on turn start to accelerate Genesis setup
+    + Elemental Trick: each critical hit generates the matching stain — at 100% crit, one cast covers all four elements
+    + Hell, Terraquake, Typhoon and Lightning Dance each consume stains and generate one stain of their own element plus one Light stain
+    + Lightning Dance consumes Earth, Ice and Fire stains for ×5 damage; Elemental Genesis needs one of each element (Light stains act as wildcards)
+    + Cleim Level 20 doubles the turn's damage when the turn starts with an Earth, Fire, Ice and Lightning stain
     + Reserve team role: Lune as DPS + healing, Monoco as break + AP flow
 
 ---
@@ -19,14 +19,16 @@
 
 Lune's central system is **stain generation and consumption**. Skills generate stains by element; Elemental Genesis consumes one of each of the four elements (Fire, Earth, Lightning, Ice) for extreme damage. **Light stains act as wildcards** — a Light stain can substitute for any missing element. Maximum 4 stains at once.
 
-**Elemental Genesis stain setup:** Any two of Wildfire (Fire+Light), Terraquake (Earth+Light), Lightning Dance (Lightning+Light) produce 4 stains covering all four elements via the Light wildcard. Kralim Level 10 generates 2 random stains on turn start, giving a head start each turn.
+**Stain setup:** Elemental Trick generates the stain matching each critical hit, so at 100% crit one cast gives all four elements. Alternatively, any two of Hell (Fire+Light), Terraquake (Earth+Light), Typhoon (Ice+Light) and Lightning Dance (Lightning+Light) produce 4 stains covering all four elements via the Light wildcard.
 
-**Kralim Level 4 damage stacking:** Casting a skill increases skill damage of all other elements by +20%. Resets when casting a skill of a previously used element. Encourages varied element usage.
+**Cleim Level 20:** Starting a turn with one each of Earth, Fire, Ice and Lightning stains doubles that turn's damage — the same stain set that Elemental Genesis needs.
+
+**Kralim (Elemental Genesis build):** Level 4 — casting a skill increases skill damage of all other elements by +20%; resets when casting a skill of a previously used element. Level 10 — generates 2 random stains on turn start if she has none.
 
 **Stain interactions:**
 - Mayhem: consumes ALL stains for damage and Break. Requires 4 stains for Break.
 - Healing Light: consumes 2 Earth stains to cost 0 AP.
-- Kralim Level 20: +1 AP when Stains are consumed.
+- Kralim Level 20 (Elemental Genesis build): +1 AP when Stains are consumed.
 
 ---
 
@@ -77,19 +79,6 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 <!-- GENERATED:END -->
 - **Notes:** Obtained after defeating Clea Unleashed (post-game). Lune's best weapon.
 
-### Alternatives
-<!-- GENERATED:START weapons:Lune:Choralim -->
-- **Name:** Choralim (20)
-- **Power:** *[unknown]*
-- **Element:** Fire
-- **Scaling:** Defence A, Agility B
-- **Effects:**
-    - Level 4: 100% Critical Chance when 4 Stains are simultaneously active.
-    - Level 10: 20% increased damage for each consecutive turn without taking damage. Can stack up to 5 times.
-    - Level 20: Critical hits apply Burn.
-<!-- GENERATED:END -->
-- **Notes:** Circular dependency as primary weapon; may serve as crit-maintenance layer once base 100% crit established. Role in endgame build needs clarification.
-
 ### Previous
 <!-- GENERATED:START weapons:Lune:Trebuchim -->
 - **Name:** Trebuchim (25)
@@ -101,7 +90,7 @@ Lune's central system is **stain generation and consumption**. Skills generate s
     - Level 10: +1 AP when Stains are consumed.
     - Level 20: Base attack generates 2 random stains.
 <!-- GENERATED:END -->
-- **Notes:** Stain generation weapon, used with Mayhem. Replaced by Kralim for Genesis build.
+- **Notes:** Stain generation weapon, used with Mayhem. Chosen over Colim (see Rejected). Replaced by Kralim for the Genesis build: its random free-aim stains don't suit Genesis's exact element requirements.
 
 <!-- GENERATED:START weapons:Lune:Kralim -->
 - **Name:** Kralim (33)
@@ -113,11 +102,14 @@ Lune's central system is **stain generation and consumption**. Skills generate s
     - Level 10: On turn start, if no Stains, 2 random Stains generated.
     - Level 20: +1 AP when Stains are consumed.
 <!-- GENERATED:END -->
-- **Notes:** Replaced by Cleim post-game. Required for Elemental Genesis build. Note: If both generated stains are the same element, the duplicate cannot contribute to Elemental Genesis (which requires one of each element) — though it can still be used for other purposes such as Mayhem damage. A Light wildcard stain from a skill mitigates the Genesis-specific gap.
+- **Notes:** Replaced by Cleim post-game. Required for Elemental Genesis build; respec to Vitality 99 / Agility 99 completed Chat 5. Note: If both generated stains are the same element, the duplicate cannot contribute to Elemental Genesis (which requires one of each element) — though it can still be used for other purposes such as Mayhem damage. A Light wildcard stain from a skill mitigates the Genesis-specific gap.
 
 ### Rejected
 - **Colim:** Tested Act 2. 14% attack loss; identical AP economy; no free-aim stain generation. Rejected.
-- **Trebuchim for Genesis:** Trebuchim's free-aim random stain generation incompatible with precise Genesis element requirements — replaced by Kralim for first two stains plus varied skills for another stain plus a light stain.
+- **Choralim:** L4 crit effect is redundant — Lune is already at 100% crit. Also a circular dependency as primary weapon (see Errors to Avoid).
+- **Scaverim:** Evaluated vs Kralim. Dark Stain ramp-up suits a sustained main-team role, not reserve.
+
+*Other weapons are listed in `data/weapons.json`.*
 
 ---
 
@@ -130,10 +122,6 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 | 2    | Sweet Kill       | 31    | Speed +672, Crit +36% | Recover 50% Health on killing an enemy.                                 |
 | 3    | Rush On Powerful | 31    | Speed +639, Crit +35% | Apply Rush on applying Powerful.                                        |
 <!-- GENERATED:END -->
-
-*Previous Pictos (Longer Shell, Healing Share, Powerful on Shell) replaced Chat 5. Longer Shell moved to Monoco; Healing Share retired.*
-
-*Powerful on Shell fires when Lune casts Healing Light (Shell applied via Protecting Heal Lumina) — cascades to Longer Shell on Monoco and boosts Lune's own damage.*
 
 ---
 
@@ -274,36 +262,34 @@ Lune's central system is **stain generation and consumption**. Skills generate s
 
 ## Build Options
 
-| Build                | Role              | Key Skills                                                                  | Key Weapon | Status   | Notes                                                                                             |
-|----------------------|-------------------|-----------------------------------------------------------------------------|------------|----------|---------------------------------------------------------------------------------------------------|
-| Mayhem               | DPS / healer      | Mayhem, Wildfire, Crustal Crush, Thunderfall, Healing Light, Rebirth        | Trebuchim  | Previous | Use Trebuchim + skills to generate stains, Mayhem for damage + break. Heavily used in Acts 1 & 2. |
-| Elemental Genesis    | DPS / healer      | Hell, Terraquake, Lightning Dance, Elemental Genesis, Mayhem, Healing Light | Kralim     | Current  | Vitality 99, Agility 99, Luck 30. Reserve team role.                                              |
+| Build                | Role              | Key Skills                                                                          | Key Weapon | Status                       | Notes                                                                                             |
+|----------------------|-------------------|-------------------------------------------------------------------------------------|------------|------------------------------|---------------------------------------------------------------------------------------------------|
+| Lightning Dance      | DPS / healer      | Elemental Trick, Elemental Genesis, Lightning Dance, Hell, Typhoon, Terraquake      | Cleim      | Current                      | Elemental Trick crits generate all four stains. Lightning Dance consumes Earth, Ice and Fire for ×5 damage. Cleim's L10 effect adds Light damage on any skill damage; its L20 effect doubles the turn's damage when the turn starts with all four stains. Elemental Genesis kept for multiple enemies. |
+| Elemental Genesis    | DPS / healer      | Hell, Terraquake, Lightning Dance, Elemental Genesis, Thermal Transfer, Healing Light | Kralim   | Previous                     | Vitality 99, Agility 99, Luck 51 (Might 48). Reserve team role.                                   |
+| Simon fight          | DPS / healer      | Hell, Terraquake, Ice Lance, Healing Light, Rebirth, Elemental Genesis              | Kralim     | Alternative (Simon, Chat 24) | As planned before the fight. See subsection.                                                      |
+| Mayhem               | DPS / healer      | Mayhem, Wildfire, Crustal Crush, Thunderfall, Healing Light, Rebirth                | Trebuchim  | Previous                     | Use Trebuchim + skills to generate stains, Mayhem for damage + break. Heavily used in Acts 1 & 2. |
 
 ### Simon fight
 
-**Party position:** Main team (Team 1) with Verso and Lune.
+*Alternative build for Simon, as planned before the fight (Plan E). Simon was beaten with Plan F (Chat 24), a different team — see Verso's Stunlock build.*
 
-**Lumina changes:** Base Shield not in reserve team core — no change needed.
+**Party position:** Main team (Team 1) with Verso and Monoco.
+
+**Lumina changes:** None (Base Shield was not in the reserve team's core suite at the time).
 
 **Skills changes (from standard):**
 - Swap: Mayhem → Rebirth (better utility in boss fight; Mayhem less effective in 1v1)
 - Note: Lightning Dance → Ice Lance swap was applied in Chat 22 for Simon (Ice Lance applies Slow, useful for turn order control)
 
-**Current equipped:** Hell, Terraquake, Ice Lance, Healing Light, Rebirth, Elemental Genesis
+**Equipped for the fight:** Hell, Terraquake, Ice Lance, Healing Light, Rebirth, Elemental Genesis
 
-**Role in Simon Phase 3:** Elemental Genesis for damage; Ice Lance to apply Slow on Simon; Healing Light for party sustain; Rebirth to revive fallen allies. Lune contributes AP generation for Verso via Overload if Verso is active. Healing less effective given Simon's high damage output.
-
-**Revert after Simon:** Swap Ice Lance → Lightning Dance; swap Rebirth → Mayhem (or reassess — Rebirth may be worth keeping permanently).
+**Role in Simon Phase 3:** Elemental Genesis for damage; Ice Lance to apply Slow on Simon; Healing Light for party sustain; Rebirth to revive fallen allies. Healing less effective given Simon's high damage output.
 
 ---
 
 ## Key Decisions
 
-- **Trebuchim over Colim:** Tested and confirmed. 14% attack loss with Colim, identical AP economy, no stain generation on free-aim. Trebuchim optimal for prior playstyle.
-- **Kralim over Trebuchim:** Kralim required for Elemental Genesis build. Respec to Vitality 99 / Agility 99 completed Chat 5.
-- **Burn Affinity over Warming Up for Pictos:** Warming Up takes 5 turns to reach 25% damage cap — too slow for reserve entry. Burn Affinity fires immediately from turn 1 via Wildfire.
-- **Burning Death over Sniper as third Pictos:** Higher Crit (+24% vs +13%) and useful on-death burn effect more relevant for Lune's role than Sniper's Speed advantage.
-- **Protecting Heal added:** Activates Shell on every Healing Light cast, enabling Longer Shell extension on Monoco and Powerful on Shell bonus for Lune.
+- **Cleim over Kralim (post-game):** Cleim's Light damage on every skill hit and doubled damage on full-stain turns shift the focus from Elemental Genesis to Lightning Dance. Elemental Genesis stays in the loadout for multiple enemies.
 
 ---
 

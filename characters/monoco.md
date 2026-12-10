@@ -5,8 +5,13 @@
 ## Role
 
 - **Primary role:** AP battery / support / breaker
-- **Party position:** Active in Act 3 levelling team (Verso / Monoco / Sciel); reserve in endgame team (Maelle / Sciel / Verso)
-- **Synergies:** Potier Energy gives 1–3 AP to all allies (+1 on Caster Mask = 2–4 AP total); Stalact Punches fills Break bar enabling Verso's Perfect Break (Break trigger + S Rank jump); Abbest Wind cycles the Bestial Wheel and grants a free second turn on Agile Mask; turn order (goes last) means AP refill arrives after Sciel and Verso have spent
+- **Party position:** Reserve team with Lune
+- **Synergies:**
+    + Potier Energy gives 1–3 AP to all allies (+1 on Caster Mask = 2–4 AP total)
+    + Stalact Punches fills the Break bar, enabling Verso's Perfect Break (Break trigger + S Rank jump)
+    + Orphelin Cheers applies Powerful to 1–3 allies
+    + Chapelier Slash applies Mark (AoE); Grosse Tête Whack applies Defenceless
+    + Turn order: in the recorded stats Monoco is faster than Lune (Speed 2856 vs 2543), so in the reserve team he acts first and Potier Energy's AP arrives before Lune spends
 
 ---
 
@@ -27,11 +32,11 @@ Monoco's central system is the **Bestial Wheel** — a 9-position ring of masks 
 | Potier Energy         | +6    | Caster — +1 AP to all allies                 |
 | Pelerin Heal          | +3    | Caster — 40% HP heal in addition to Regen    |
 | Chalier Combo         | +3    | Balanced — increased damage                  |
-| Moissonneuse Vendange | +3    | Balanced                                     |
+| Moissonneuse Vendange | +2    | Balanced                                     |
 
 **⚠️ The ★ symbol on a skill icon means "can Break enemies" — NOT extra wheel movement.**
 
-**Bénisseur Mortar** jumps to Almighty Mask ONLY when the target is Marked. Without reliable Mark, it does not jump — making it a weak standard skill without the current team's Mark frequency.
+**Bénisseur Mortar** jumps to Almighty Mask ONLY when the target is Marked. Without a Mark it does not jump. Chapelier Slash now lets Monoco apply his own Mark.
 
 ### Skill Acquisition
 
@@ -109,7 +114,8 @@ Since a post-launch patch, all skills are obtainable post-game. The Endless Towe
 
 ### Rejected
 - **Monocaro:** Starts in Balanced Mask — caused rotation desync (Chalier Combo 7 AP on Turn 1 unaffordable).
-- **Nusaro as endgame weapon:** Correct endgame weapon is Joyaro.
+
+*Other weapons are listed in `data/weapons.json`.*
 
 ---
 
@@ -123,11 +129,7 @@ Since a post-launch patch, all skills are obtainable post-game. The Endless Towe
 | 3    | Pro Retreat            | 32    | Health +2830, Speed +574 | Allows Flee to be instantaneous.                          |
 <!-- GENERATED:END -->
 
-Longer Shell's extension effect fires when Lune uses Healing Light (Protecting Heal Lumina applies Shell on heal).
-
-**Situational Pictos (swap in for specific bosses):**
-- Anti-Burn (22): Health +1602, Defence +801 — vs bosses applying Burn regularly
-- Anti-Blight (24): Health +1897, Defence +949 — vs bosses applying Blight
+*Situational Lumina for specific bosses (Anti-Burn, Anti-Blight and others) are in `overview/pictos-lumina-summary.md`, Section 7.*
 
 ---
 
@@ -260,9 +262,7 @@ Longer Shell's extension effect fires when Lune uses Healing Light (Protecting H
 | Troubadour Trumpet    | 3              | +4    | Caster   | ❌        | Applies a random buff to 1–3 allies.                                                          |
 <!-- GENERATED:END -->
 
-*Abbest Wind should not be removed — essential for wheel cycling and free second turn on Agile Mask.*
-
-Full skill reference (AP cost, wheel move, mask, effect, mask bonus, learned/equipped status) in `data/skills.json`.
+Full skill reference (AP cost, wheel move, mask, effect, mask bonus) in `data/skills.json`; learned/equipped status in `data/characters.json`.
 
 ---
 
@@ -282,16 +282,20 @@ Full skill reference (AP cost, wheel move, mask, effect, mask bonus, learned/equ
 
 Monoco is very versatile and can be built many different ways. Below are some that I have tried.
 
-| Build          | Role                 | Key Skills                                                                                       | Key Lumina                                        | Status   | Notes                                                       |
-|----------------|----------------------|--------------------------------------------------------------------------------------------------|---------------------------------------------------|----------|-------------------------------------------------------------|
-| Levelling team | Break + support/heal | Potier Energy, Stalact Punches, Abbest Wind, Moissonneuse Vendange, Chalier Combo, Pelerin Heal  |                                                   | Previous | Versatile; can cover Lune's roles                           |
-| Reserve team   | Break + AP support   | Potier Energy, Stalact Punches, Abbest Wind, Moissonneuse Vendange, Chalier Combo, Portier Crash | Reserve core + Staggering Attack + Breaking Death | Current  | Joyaro equipped; Longer Shell/Energising Turn/Sniper Pictos |
+| Build          | Role                 | Key Skills                                                                                       | Key Lumina                                        | Status                       | Notes                                                       |
+|----------------|----------------------|--------------------------------------------------------------------------------------------------|---------------------------------------------------|------------------------------|-------------------------------------------------------------|
+| Reserve team   | Break + AP support   | Orphelin Cheers, Stalact Punches, Potier Energy, Moissonneuse Vendange, Chapelier Slash, Grosse Tête Whack | Core suite + Staggering Attack, Break Specialist, Energising Break | Current | Joyaro equipped; Augmented First Strike / Charging Critical / Pro Retreat Pictos |
+| Simon fight    | Break + debuffs      | Lancelier Impale, Orphelin Cheers, Chapelier Slash, Moissonneuse Vendange, Grosse Tête Whack, Potier Energy | Unchanged                               | Alternative (Simon, Chat 24) | As planned before the fight. See subsection.                |
+| Death Bomb     | Self-destructing support | Irrelevant                                                                                   | Death suite (see subsection)                      | Alternative (solo Maelle)    | Pairs with Maelle's Solo At Death's Door build              |
+| Levelling team | Break + support/heal | Potier Energy, Stalact Punches, Abbest Wind, Moissonneuse Vendange, Chalier Combo, Pelerin Heal  |                                                   | Previous                     | Versatile; can cover Lune's roles                           |
 
 ### Simon fight
 
+*Alternative build for Simon, as planned before the fight (Plan E). Simon was beaten with Plan F (Chat 24), a different team — see Verso's Stunlock build. The wheel rotation below is reusable.*
+
 **Party position:** Main team (Team 1) with Verso and Lune.
 
-**Lumina changes:** Base Shield not in reserve team core — no change needed.
+**Lumina changes:** None (Base Shield was not in the reserve team's core suite at the time).
 
 **Skills changes (from standard):**
 - Chat 22: Abbest Wind → Lancelier Impale (applies Slow — useful for Simon turn order control)
@@ -299,7 +303,7 @@ Monoco is very versatile and can be built many different ways. Below are some th
 - Chat 23: Chalier Combo → Orphelin Cheers (applies Powerful to 1–3 allies; first target player-chosen)
 - Chat 23: Stalact Punches → Chapelier Slash (AoE Mark — supports burst damage via Mark debuff)
 
-**Current equipped:** Lancelier Impale, Orphelin Cheers, Chapelier Slash, Moissonneuse Vendange, Grosse Tête Whack, Potier Energy
+**Equipped for the fight:** Lancelier Impale, Orphelin Cheers, Chapelier Slash, Moissonneuse Vendange, Grosse Tête Whack, Potier Energy
 
 **Wheel rotation for Simon (optimised):**
 Start: Almighty Mask (Joyaro L4). Suggested opening sequence:
@@ -311,10 +315,6 @@ Start: Almighty Mask (Joyaro L4). Suggested opening sequence:
 
 Keep Mark and Defenceless persistent throughout fight (not saved for burst only).
 
-**Post-Simon review needed:** Abbest Wind was removed for Simon but is noted as essential for general wheel cycling and free second turn on Agile Mask. Reassess after fight whether to reinstate it. Abbest Wind may not be worth reinstating if Cheater gives sufficient extra turns.
-
-**Revert after Simon:** Reassess full skill loadout — don't automatically restore pre-Simon set. Review Abbest Wind, Stalact Punches, Portier Crash, Chalier Combo relevance for post-Simon content.
-
 ### Alternative skills
 
 - **Évêque Spear:** Situational debuff (Powerless 3 turns) — worth having for specific boss fights.
@@ -325,16 +325,16 @@ Keep Mark and Defenceless persistent throughout fight (not saved for burst only)
 
 Self-destructing support build designed to pair with solo Maelle (At Death's Door build). Monoco's Auto Death fires at battle start before any turns are taken, triggering the full death suite and providing burns, shields, and debuffs before Maelle acts.
 
-**Party position:** Main team alongside Maelle (replacing a reserve character). Ensures the three reserve characters are the desired three (Verso, Sciel, Lune).
+**Party position:** Active party of Maelle and Monoco only, so Verso, Sciel and Lune are the three in reserve.
 
-**Pictos:** Empty slot / Longer Break (L29) / The One (L31)
+**Pictos (as recorded, Chat 32):** Empty slot / Longer Break (L29) / The One (L31)
 
 - The One provides over 100% crit chance to increase Death Bomb and Burning Death damage. It also reduces max HP to 1, which is fine as he is trying to die anyway.
 - Longer Break extends break duration from Breaking Death (not sure this always fires as the death wasn't caused by an enemy).
 
 **Skills:** Irrelevant
 
-**LP:** 166/186 (20 spare)
+**LP (as recorded, Chat 32):** 166/186 (20 spare)
 
 **Death suite — fires at battle start via Auto Death:**
 - Death Bomb (5LP) — deals damage to all enemies on death
@@ -344,7 +344,7 @@ Self-destructing support build designed to pair with solo Maelle (At Death's Doo
 - Energising Death (5LP) — allies gain +4 AP
 - Breaking Death (5LP) — fully charges enemy break bar on death
 
-**Active Lumina (full list):** Auto Death (1), Breaking Death (5), Burning Death (5), Death Bomb (5), Energising Death (5), Greater Defenceless (15), Greater Powerful (10), Greater Powerless (15), Greater Rush (10), Greater Shell (10), Greater Slow (15), Longer Break (10, Pictos), Longer Burn (15), Longer Powerful (10), Longer Rush (10), Longer Shell (10), Painted Power (5), Protecting Death (5), Shielding Death (10), The One (1, Pictos)
+**Active Lumina (full list, as recorded, Chat 32):** Auto Death (1), Breaking Death (5), Burning Death (5), Death Bomb (5), Energising Death (5), Greater Defenceless (15), Greater Powerful (10), Greater Powerless (15), Greater Rush (10), Greater Shell (10), Greater Slow (15), Longer Break (10, Pictos), Longer Burn (15), Longer Powerful (10), Longer Rush (10), Longer Shell (10), Painted Power (5), Protecting Death (5), Shielding Death (10), The One (1, Pictos)
 
 **Notes:**
 - Painted Power (5LP) enables Death Bomb to exceed the 9,999 damage cap.
@@ -357,24 +357,21 @@ Self-destructing support build designed to pair with solo Maelle (At Death's Doo
 ## Key Decisions
 
 - **Joyaro over Nusaro:** Respec complete. Agility 99 / Defence 99 confirmed optimal. Joyaro L4 (Almighty Mask start) and L20 (Break damage doubled in Almighty) are strong for break role.
-- **Longer Shell over Anti-Burn/Anti-Blight as permanent Pictos:** Stats (Health +2757, Defence +1572) serve the survivability role well. Anti-Burn and Anti-Blight available as situational Lumina when needed.
-- **Sniper as third Pictos:** Speed +529, Crit +13% — best available stat stick for Monoco's reserve DPS support role. Effect wasted on Joyaro build but stats are strong.
-- **Chalier Combo retained:** Community verified 6-hit high damage with no conditionals. Better than Bénisseur Mortar (requires Mark on target for Almighty jump — unreliable without Lune/Maelle).
-- **Abbest Wind unneeded with Cheater:** Free turns don't work with Cheater. Abbest Wind much less useful than previously.
+- **Abbest Wind unneeded with Cheater:** Its free second turn doesn't work with Cheater — bonus turns can't trigger further bonus turns.
 
 ---
 
 ## Errors to Avoid
 
 - **Nusaro as endgame weapon:** Said Nusaro Level 20 is the endgame weapon. Correct: endgame weapon is Joyaro.
-- **Abbest Wind removal:** Recommended removing it. Wrong: essential for wheel cycling and free second turn. Matt corrected this.
+- **Abbest Wind removal (Chat 1):** Recommended removing it. Correct before Cheater: Abbest Wind was essential for mask cycling and a free second turn. Cheater made its extra turn redundant (Chat 24).
 - **Auto Shell = Base Shield:** Distinct mechanics. Base Shield = 1 damage-absorbing shield buffer per turn; Shell = 20% damage reduction for 3 turns.
 - **Painted Power as Pictos:** Recommended as a Pictos for Monoco. Wrong: it is a 5 LP Lumina available to all characters — wasting a Pictos slot is inefficient.
 - **Healing Counter LP cost:** Listed as 1 LP. Correct: 10 LP.
-- **Energising Break frequency overestimated:** Triggers only on Break (1–2 per boss fight). Replaced by Energising Heal.
+- **Energising Break frequency overestimated:** Triggers only on Break (1–2 per boss fight).
 - **Initial stat advice (0 Defence):** Recommended zeroing Defence without knowing it contributes to crit rate. Testing showed 0 Defence → Crit drops from 23% to 5%.
 - **Pelerin Heal status removal:** Said it removes status effects. Correct: Regen only (and 40% heal on Caster Mask).
 - **Bestial Wheel ★ symbol:** Mistaken for bonus wheel movement. Correct: ★ = can Break enemies. Unrelated to wheel movement.
 - **Confirmation bias on player skill suggestions:** Accepted Évêque Spear and Chalier Combo without independent research.
-- **Bénisseur Mortar Almighty jump:** Jumps to Almighty ONLY if target is Marked. Not a reliable Almighty access tool without Mark frequency from Lune/Maelle.
+- **Bénisseur Mortar Almighty jump:** Jumps to Almighty ONLY if target is Marked. Not a reliable Almighty access tool unless the target is Marked — Chapelier Slash now provides Monoco's own Mark.
 - **Teamwork scope:** "All allies" means the active party only (Lune + Monoco when reserve), not all 5 characters. Confirmed via search Chat 5.

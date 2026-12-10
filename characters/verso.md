@@ -4,20 +4,19 @@
 
 ## Role
 
-- **Primary role:** Mid-game DPS (levelling team); endgame main DPS
-- **Party position:** Active in Act 3 levelling team (Verso / Monoco / Sciel); planned endgame team (Maelle / Sciel / Verso)
+- **Primary role:** Main DPS
+- **Party position:** Endgame main team (Maelle / Sciel / Verso)
 - **Synergies:**
     + Receives Fortune's Fury from Sciel (doubled damage)
     + Intervention from Sciel grants extra turn (good for Steeled Strike) + 4 AP for burst
     + Monoco's Stalact Punches fills Break bar for Verso's Perfect Break (triggers Break + jumps to S Rank)
-    + Marking Shot + Rewarding Mark Lumina generate AP return for party
     + Breaking Death Lumina fills Break bar on death, which allows Verso to jump back to Rank S when revived using Perfect Break
 
 ---
 
 ## Mechanics
 
-Verso's central system is **Perfection and Rank**. Perfection is a resource that fills a rank meter; higher ranks give higher damage multipliers and unlock skill bonuses. Rank order: **D → C → B → A → S**. Skills and parries generate Perfection. D is the true base rank — previous note of C as starting rank was because Lighteram's Level 4 set a floor of C. With Simoso there is no rank floor; hits can take Verso back to D.
+Verso's central system is **Perfection and Rank**. Perfection is a resource that fills a rank meter; higher ranks give higher damage multipliers and unlock skill bonuses. Rank order: **D → C → B → A → S**. Skills and parries generate Perfection. D is the true base rank — previous note of C as starting rank was because Lanceram's Level 4 set a floor of C. With Simoso there is no rank floor; hits can take Verso back to D.
 
 **Critical mechanic:** Rank bonuses apply ONLY at the **exact rank stated** — not at higher ranks. Yellow skill text in-game indicates an active rank bonus.
 
@@ -42,7 +41,7 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 
 **Steeled Strike:** Charges for 1 turn; executes following turn for extreme damage. Interrupted if Verso takes any damage during charge. Requires Cheater (consecutive turns) to use safely. S Rank bonus requires building to Rank S (no longer auto-starts at S with Simoso).
 
-**Burst sequence (endgame):** Verso (normal turn): base attack to farm AP → Verso (Cheater turn): Steeled Strike charge → Sciel (normal turn): Fortune's Fury on Verso → Sciel (Cheater turn): Intervention on Verso → Verso (Intervention turn): Steeled Strike executes with Fortune's Fury active. Combined multiplier: Rank S (×3.0) × Fortune's Fury (×2.0) × Simoso (~9 of 13 hits doubled) = very high total output before Steeled Strike's own multiplier. With Frenzy Pictos: additional compound ×1.1 per Steeled Strike hit (ceiling ×3.14 at hit 13).
+**Burst sequence (endgame):** Verso (normal turn): base attack to farm AP → Verso (Cheater turn): Steeled Strike charge → Sciel (normal turn): Fortune's Fury on Verso → Sciel (Cheater turn): Intervention on Verso → Verso (Intervention turn): Steeled Strike executes with Fortune's Fury active. Combined multiplier: Rank S (×3.0) × Fortune's Fury (×2.0) × Simoso (~9 of 13 hits doubled) = very high total output before Steeled Strike's own multiplier. With the Frenzy Lumina: additional compound ×1.1 per Steeled Strike hit (ceiling ×3.14 at hit 13).
 
 **Solo fights:** Both completed (vs Francois, vs Monoco).
 
@@ -95,13 +94,13 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 - **Notes:**
     - The L4 extra hit copies the main hit exactly — same damage value and crit multiplier, including from Frenzy stacking.
     - With Steeled Strike (13 hits), approximately 9 hits are doubled by Simoso.
-    - Frenzy (Pictos) stacks compound ×1.1 per Steeled Strike hit only; Simoso copies do not advance the Frenzy stack — ceiling ×3.14 at hit 13.
+    - Frenzy (Lumina) stacks compound ×1.1 per Steeled Strike hit only; Simoso copies do not advance the Frenzy stack — ceiling ×3.14 at hit 13.
     - Alternating Critical has no synergy at 100% crit (all hits including Simoso copies benefit from guaranteed crits).
     - Base Shield now functional (was blocked by Chevalam L4).
 
 ### Alternatives
-- **Dreameso** — Agility + Luck scaling; Rank gain on Counterattack; deferred until parry/counterattack rate improves.
-- **Seeram** — Vitality + Agility. Can't reach Rank S. S-tier ONLY for End Bringer stunlock build. Purchased from Unfinished Cruler, Coastal Cave.
+- **Seeram** — Vitality + Agility. Can't reach Rank S, which is what the End Bringer stunlock build needs (see Build Options › Stunlock). Used in Plan F, which beat Simon (Chat 24). Purchased from Unfinished Cruler, Coastal Cave.
+- **Corpeso** — Vitality A / Agility B. Burn-stacking build: base attack applies 2 Burn per Rank; synergises with Maelle's Burning Canvas.
 
 ### Previous
 <!-- GENERATED:START weapons:Verso:Lanceram -->
@@ -124,7 +123,7 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 - **Effects:**
     - Level 4: Lose only 1 Perfection on hit instead of full rank demotion.
 <!-- GENERATED:END -->
-- **Notes:** Act 2 weapon. Replaced by Chevalam.
+- **Notes:** Act 2 weapon. Chosen over Glaceso (2 Recoats net, no forgiveness) while parry skills were developing. Replaced by Chevalam.
 
 <!-- GENERATED:START weapons:Verso:Chevalam -->
 - **Name:** Chevalam (33)
@@ -137,6 +136,14 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
     - Level 20: Apply Rush on Rank S.
 <!-- GENERATED:END -->
 - **Notes:** Previous endgame weapon, replaced by Simoso at Chat 24. Cheater turns stack the L10 bonus automatically.
+
+### Rejected
+- **Dreameso:** Rank gain on Counterattack depends on parrying, which isn't reliable enough to build around.
+- **Esquiso:** Aureole rewards dying repeatedly to stack damage. Not Matt's playstyle.
+- **Contorso:** Loses Rank S when hit, with no forgiveness. Simoso already keeps Verso at Rank A or above.
+- **Glaceso:** Costs 2 Recoats net; no forgiveness mechanic.
+
+*Other weapons are listed in `data/weapons.json`.*
 
 ---
 
@@ -298,32 +305,25 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 
 ## Build Options
 
-| Build Name                   | Role     | Key Skills                                                                                  | Key Lumina  | Status   | Notes                                                                     |
-|------------------------------|----------|---------------------------------------------------------------------------------------------|-------------|----------|---------------------------------------------------------------------------|
-| Levelling team (pre-Cheater) | DPS      | Quick Strike, Assault Zero, Strike Storm, Marking Shot, Phantom Stars, Perfect Break        | Core suite  | Complete | Rank build via Strike Storm crits; Perfect Break for S Rank jump          |
-| Solo fights (completed)      | Solo DPS | Quick Strike, Assault Zero, Defiant Strike, Perfect Break, Perfect Recovery, Paradigm Shift | Solo Pictos | Complete | Second Chance borrowed from Maelle; now returned                          |
-| Endgame (post-Cheater)       | Main DPS | Quick Strike, End Bringer, Phantom Stars, Perfect Break, Steeled Strike, Overload           | Core suite  | Current  | Light Holder → Overload swap Chat 23.                                     |
-| End Bringer stunlock         | DPS      | End Bringer, Overload, Perfect Break, Quick Strike, Phantom Stars, Steeled Strike           | Core suite  | Future   | Seeram caps at Rank A, Overload jumps to A + End Bringer reapplies stun   |
+| Build Name                   | Role     | Key Skills                                                                                  | Key Lumina                                                  | Status                       | Notes                                                                     |
+|------------------------------|----------|---------------------------------------------------------------------------------------------|-------------------------------------------------------------|------------------------------|---------------------------------------------------------------------------|
+| Endgame (post-Cheater)       | Main DPS | End Bringer, Light Holder, Perfect Break, Phantom Stars, Steeled Strike, Overload           | Core suite; At Death's Door, Confident Fighter, Inverted Affinity | Current                | Overload to 1 HP, then low-health multipliers. Light Holder replaced Quick Strike. |
+| End Bringer stunlock         | DPS      | End Bringer, Overload, Perfect Break, Quick Strike, Phantom Stars, Steeled Strike           | Core suite                                                  | Alternative                  | Seeram caps at Rank A, Overload jumps to A + End Bringer reapplies stun. Proven: Plan F beat Simon (Chat 24). |
+| Simon fight                  | Main DPS | See subsection                                                                              | Core suite, Base Shield out                                 | Alternative (Simon, Chat 24) | Plan F used; Plan E as planned                                            |
+| Levelling team (pre-Cheater) | DPS      | Quick Strike, Assault Zero, Strike Storm, Marking Shot, Phantom Stars, Perfect Break        | Core suite                                                  | Previous                     | Rank build via Strike Storm crits; Perfect Break for S Rank jump          |
+| Solo fights                  | Solo DPS | Quick Strike, Assault Zero, Defiant Strike, Perfect Break, Perfect Recovery, Paradigm Shift | Solo Pictos                                                 | Previous                     | Second Chance borrowed from Maelle; now returned                          |
 
 ### Simon fight
 
-**Plan E:** Verso in main party (Team 1: Verso + Lune + Monoco). Standard endgame loadout applies with the following notes:
-- Base Shield excluded (20LP freed) — not useful given Simon's damage output
-- Overload replaces Light Holder — better AP generation for Verso in sustained fight
-- Angel Eyes gradient skill used defensively as well as offensively (applies Aureole auto-revive)
+*Alternative builds for Simon (Chat 24). Plan F beat Simon; Plan E was the earlier plan.*
 
-**Plan F:** Team: Verso/Sciel/Maelle (same as Plan A/B). Sciel sets up Twilight for speed advantage; Verso stunlocks using Overload + End Bringer (see stunlock build); Maelle executes Gommage burst as in other plans.
+**Plan F (used, Chat 24):** Team Verso / Sciel / Maelle. Sciel sets up Twilight for speed advantage. Verso equips Seeram (caps him at Rank A) and stunlocks using Overload + End Bringer — see Stunlock below. Maelle executes the Gommage burst.
 
-**Lumina changes:** Base Shield excluded from main team core for Simon fight (non-functional vs Simon's damage output; Verso's Base Shield already excluded permanently due to Chevalam). No further Lumina changes.
-
-**Skills changes (from standard):**
-- Swap: Light Holder → Overload (better AP generation for sustained fight; functionally similar Rank climbing)
-
-**Role:** Main DPS in Team 1 (Verso + Lune + Monoco). Primary damage dealer across all three phases. Angel Eyes gradient used both offensively and defensively (Aureole auto-revive). Second Chance provides revival safety net.
-
-**Plan F:** Verso/Sciel/Maelle — same composition as Plans A and B. Sciel sets up Twilight for speed advantage; Verso stunlocks using Overload + End Bringer (stunlock is Verso's mechanic; the team around him is unchanged). Maelle executes Gommage burst. Equip Seeram instead of Chevalam — caps Verso at Rank A, required for the End Bringer loop. Not yet attempted.
-
-**Revert after Simon:** swap Overload → Light Holder (or reassess); re-equip Chevalam if Seeram was used.
+**Plan E (planned):** Verso as main DPS in Team 1 (Verso + Lune + Monoco) across all three phases. Standard endgame loadout, with:
+- Base Shield excluded — not useful given Simon's damage output
+- Overload instead of Light Holder — better AP generation in a sustained fight
+- Angel Eyes gradient skill used defensively as well as offensively (Aureole auto-revive)
+- Second Chance as the revival safety net
 
 ### Stunlock
 
@@ -332,17 +332,15 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 - End Bringer does massive damage to stunned targets
 - At Rank A, End Bringer also reapplies stun on a broken target and this can be repeated each turn as long as Verso goes between target turns
 - Use Sciel for tempo control so Verso can act every turn
+- Proven: this is how Simon was beaten (Plan F, Chat 24)
 
 ---
 
 ## Key Decisions
 
-- **Gaulteram over Glaceso:** Glaceso costs 2 Recoats net; no forgiveness mechanic. Gaulteram Level 4 forgiveness critical while parry skills developing. Same scaling as Chevalam = clean future swap.
-- **Marking Shot over Defiant Strike:** Same 100% Mark. Defiant Strike costs 30% HP per use — unacceptable at ~20% parry rate. Marking Shot: 2 AP, no HP cost.
-- **Strike Storm over Defiant Strike (damage slot):** More damage, synergises with Fortune's Fury. Mark handled by Marking Shot.
 - **Phantom Stars retained:** Essential for AoE in Visages and multi-enemy areas. Useless in 1v1 — never use in boss fights.
 - **Energising Break rotation confirmed (Chat 31):** Perfect Break (7 AP, 5 at B Rank) → Energising Break trigger (+3 AP via Energy Master) → Cheater turn → End Bringer (9 AP) on stunned target. Very effective — use when stun is available as an alternative to Steeled Strike burst.
-- **Frenzy Pictos:** Stacks compound ×1.1 per Steeled Strike hit; Simoso copies do not advance the stack. Ceiling: ×3.14 at hit 13. Strong multiplier for endgame burst.
+- **Frenzy Lumina:** Stacks compound ×1.1 per Steeled Strike hit; Simoso copies do not advance the stack. Ceiling: ×3.14 at hit 13. Strong multiplier for endgame burst.
 - **Powerful Shield:** 5LP. +10% damage per Shield Point on self — effectively permanent with Base Shield active. High value at low LP cost.
 - **At Death's Door vs Clea's Life (Chat 32):** There are two ways of handling the reduction to 1HP from Overload — Clea's Life restores health to full immediately on the following Cheater turn and removes the risk from the health reduction. Alternatively, At Death's Door and several other Lumina provide huge damage boosts when on low health. For most battles, the At Death's Door option is best, as fights are over quickly due to huge damage spikes from Steeled Strike and End Bringer. For some tough boss battles, the Clea's Life option may be required for survivability.
 - **Empowering Parry removed (Chat 32):** 5LP Lumina removed from loadout — not firing often enough in Endless Tower to justify the LP cost.
@@ -362,6 +360,6 @@ Verso's central system is **Perfection and Rank**. Perfection is a resource that
 - **Chevalam "available right now at Level 56":** Recommended level is 65–70+.
 - **Gaulteram as Act 3 endgame weapon:** It is an Act 2 weapon.
 - **Rank loss on hit as weapon-specific:** General Verso mechanic. Gaulteram's forgiveness is the exception.
-- **Rank starts at C:** Rank starts at D. C was the effective floor with Lighteram equipped. With Chevalam there is no floor — hits can send Verso back to D.
-- **Base Shield with Chevalam:** Non-functional — Chevalam prevents shields. Remove from loadout.
+- **Rank starts at C:** Rank starts at D. C was the effective floor with Lanceram equipped. With Simoso there is no floor — hits can send Verso back to D.
+- **Base Shield with Chevalam:** Non-functional — Chevalam prevents shields. Works with Simoso.
 - **Alternating Critical + Simoso:** No synergy at 100% crit. All hits including Simoso extra hits benefit from guaranteed crits — Alternating Critical's boost applies only to non-crit hits, leaving nothing to boost.
