@@ -401,7 +401,7 @@ def run_chunk_mode(args):
         elif remote_url.endswith('.git'):
             remote_url = remote_url[:-4]
     except Exception:
-        remote_url = 'https://github.com/mattachu/claude-expedition33'
+        remote_url = 'https://github.com/mattachu/expedition33'
         print(f'WARNING: Could not infer repo URL, using default: {remote_url}')
 
     # Load inputs

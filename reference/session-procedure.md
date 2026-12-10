@@ -123,7 +123,7 @@ Chat between Matt and Claude.
 
 ## Continuous Transcript
 
-* [Formatted](chatN.md) / [Raw](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chatN/chatN.md)
+* [Formatted](chatN.md) / [Raw](https://raw.githubusercontent.com/mattachu/expedition33/main/chats/chatN/chatN.md)
 
 ## Part Files (Claude-readable)
 
@@ -138,7 +138,7 @@ For each section from `section01.md` onward, follow the steps below. Read one se
 If the section opens a new part, append a part heading to the index file:
 ```md
 
-### [Part P](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chatN/chatN-partP.md)
+### [Part P](https://raw.githubusercontent.com/mattachu/expedition33/main/chats/chatN/chatN-partP.md)
 
 ```
 
@@ -158,7 +158,7 @@ Append the section title, section link and a section description to the index fi
 Once all sections are processed, replace the `(part list to be added later)` placeholder in the index file with the actual part list, using `sed`. Follow the Part Files list format in the Index File Format section below. For example:
 
 ```bash
-sed -i 's/(part list to be added later)/* Part 1 — Opening Title: [Raw](https:\/\/raw.githubusercontent.com\/mattachu\/claude-expedition33\/main\/chats\/chatN\/chatN-part1.md)\n* Part 2 — Closing Title: [Raw](https:\/\/raw.githubusercontent.com\/mattachu\/claude-expedition33\/main\/chats\/chatN\/chatN-part2.md)/' /mnt/user-data/outputs/chatN-index.md
+sed -i 's/(part list to be added later)/* Part 1 — Opening Title: [Raw](https:\/\/raw.githubusercontent.com\/mattachu\/expedition33\/main\/chats\/chatN\/chatN-part1.md)\n* Part 2 — Closing Title: [Raw](https:\/\/raw.githubusercontent.com\/mattachu\/expedition33\/main\/chats\/chatN\/chatN-part2.md)/' /mnt/user-data/outputs/chatN-index.md
 ```
 
 Or write the part list to a temporary file and use `sed -i` with a file reference if the substitution string is unwieldy.
@@ -293,21 +293,21 @@ Chat between Matt and Claude.
 
 ## Continuous Transcript
 
-* [Formatted](chatN.md) / [Raw](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chatN/chatN.md)
+* [Formatted](chatN.md) / [Raw](https://raw.githubusercontent.com/mattachu/expedition33/main/chats/chatN/chatN.md)
 
 ## Part Files (Claude-readable)
 
-* Part 1 — Descriptive Title: [Raw](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chatN/chatN-part1.md)
-* Part 2 — Descriptive Title: [Raw](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chatN/chatN-part2.md)
+* Part 1 — Descriptive Title: [Raw](https://raw.githubusercontent.com/mattachu/expedition33/main/chats/chatN/chatN-part1.md)
+* Part 2 — Descriptive Title: [Raw](https://raw.githubusercontent.com/mattachu/expedition33/main/chats/chatN/chatN-part2.md)
 
 ## Table of Contents
 
-### [Part 1](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chatN/chatN-part1.md)
+### [Part 1](https://raw.githubusercontent.com/mattachu/expedition33/main/chats/chatN/chatN-part1.md)
 
 - **[Section Title](chatN.md#section-title)** — description.
 - **[Section Title](chatN.md#section-title)** — description.
 
-### [Part 2](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chatN/chatN-part2.md)
+### [Part 2](https://raw.githubusercontent.com/mattachu/expedition33/main/chats/chatN/chatN-part2.md)
 
 - **[Section Title](chatN.md#section-title)** — description.
 

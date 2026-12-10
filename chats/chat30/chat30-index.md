@@ -4,7 +4,7 @@ Chat between Matt and Claude.
 
 ## Continuous Transcript
 
-* [Formatted](chat30.md) / [Raw](https://raw.githubusercontent.com/mattachu/claude-expedition33/main/chats/chat30/chat30.md)
+* [Formatted](chat30.md) / [Raw](https://raw.githubusercontent.com/mattachu/expedition33/main/chats/chat30/chat30.md)
 
 ## Table of Contents
 

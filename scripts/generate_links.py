@@ -5,7 +5,7 @@ import re
 import sys
 from pathlib import Path
 
-REPO = "mattachu/claude-expedition33"
+REPO = "mattachu/expedition33"
 HASH = sys.argv[1][:8]
 BASE = f"https://raw.githubusercontent.com/{REPO}/{HASH}"
 

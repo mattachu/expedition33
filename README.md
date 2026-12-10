@@ -1,4 +1,4 @@
-# claude-expedition33
+# expedition33
 
 Tools and records for AI-assisted gameplay sessions for Clair Obscur: Expedition 33, using Claude.
 
