@@ -1,6 +1,6 @@
 # Clair Obscur: Expedition 33 — Pictos and Lumina Summary
 
-*Generated from `data/pictos-lumina.json`.*
+*Tables are generated from `data/pictos-lumina.json`; the prose is hand-written.*
 
 <!-- GENERATED:START pictos:count -->
 **210 Pictos total.** 209 obtained.

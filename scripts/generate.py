@@ -5,9 +5,12 @@ generate.py — Regenerate all GENERATED: blocks in Markdown files from JSON dat
 Reads JSON source-of-truth files and updates:
   - GENERATED: regions in characters/*.md
   - GENERATED: regions in overview/claude-expedition33.md
+  - GENERATED: regions in overview/progress.md
+  - GENERATED: regions in overview/pictos-lumina-summary.md (prose is hand-written)
   - overview/party-summary.md            (fully generated)
-  - overview/pictos-lumina-summary.md    (fully generated)
   - reference/pictos-lumina-catalogue.md (fully generated)
+
+Also warns (without stopping) about learned skills that have no skills.json entry.
 
 Usage (standalone):
     python3 scripts/generate.py [--repo-root .] [--no-interactive] [--dry-run]
@@ -161,6 +164,24 @@ def validate_pictos(data, repo_root, interactive=True, dry_run=False):
         return False
 
     return True
+
+
+# ---------------------------------------------------------------------------
+# Validation — learned skills missing from skills.json (warning only)
+# ---------------------------------------------------------------------------
+
+def check_skill_entries(data):
+    """Warn about learned skills with no skills.json entry. Never blocks generation."""
+    skills = data['skills']
+    missing = []
+    for name in CHARACTERS:
+        char = data['characters'].get(name, {})
+        known = {s['name'] for s in skills.get(name, [])}
+        missing += [(name, s) for s in char.get('skills_learned', []) if s not in known]
+    for name, skill in missing:
+        print(f'  WARNING: {name} has learned "{skill}" but skills.json has no entry')
+    if not missing:
+        print('  All learned skills have skills.json entries')
 
 
 # ---------------------------------------------------------------------------
@@ -1161,6 +1182,9 @@ def run_generate(repo_root='.', interactive=True, dry_run=False):
     print('Validating LP totals...')
     if not validate_lp(data, repo, interactive=interactive, dry_run=dry_run):
         return False
+
+    print('Checking skill entries...')
+    check_skill_entries(data)
 
     print('Building generators...')
     generators = build_generators(data)
